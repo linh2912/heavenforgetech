@@ -7,7 +7,9 @@
     const c = [99,111,110,116,97,99,116,64,104,101,97,118,101,110,102,111,114,103,101,116,101,99,104,46,99,111,109];
     const e = String.fromCharCode(...c);
     const a = document.createElement('a');
-    a.href = 'https://mail.google.com/mail/?view=cm&to=' + encodeURIComponent(e) + '&su=' + encodeURIComponent('Yêu cầu tư vấn — HeavenForge Tech');
+    const isEn = document.documentElement.lang === 'en';
+    const subj = isEn ? 'Consultation Request — HeavenForge Tech' : 'Yêu cầu tư vấn — HeavenForge Tech';
+    a.href = 'https://mail.google.com/mail/?view=cm&to=' + encodeURIComponent(e) + '&su=' + encodeURIComponent(subj);
     a.textContent = '✉ Email — ' + e;
     a.target = '_blank';
     a.rel = 'noopener noreferrer nofollow';

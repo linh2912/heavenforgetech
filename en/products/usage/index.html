@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>How to Use ForgeCore — 4-Step Operations Guide | HeavenForge Tech</title>
+    <meta name="description"
+        content="Step-by-step guide to getting started with ForgeCore: account setup &amp; receipt numbering, adding products manually or from Excel, processing warehouse receipts, and exporting reports.">
+    <meta name="keywords"
+        content="how to use ForgeCore, ForgeCore user guide, warehouse Excel import tutorial, warehouse receipt workflow, export Excel reports, HeavenForge Tech">
+    <meta name="author" content="HeavenForge Tech">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#0f1326">
+    <link rel="canonical" href="https://heavenforgetech.com/en/products/usage/">
+    <link rel="alternate" hreflang="vi" href="https://heavenforgetech.com/products/usage/">
+    <link rel="alternate" hreflang="en" href="https://heavenforgetech.com/en/products/usage/">
+    <link rel="alternate" hreflang="x-default" href="https://heavenforgetech.com/products/usage/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="How to Use ForgeCore — 4-Step Operations Guide | HeavenForge Tech">
+    <meta property="og:description"
+        content="Get up and running with ForgeCore in 4 simple steps: initial setup, bulk product import via Excel, real-time warehouse transactions, and Excel reporting.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://heavenforgetech.com/en/products/usage/">
+    <meta property="og:image" content="https://heavenforgetech.com/assets/cai_dat.webp">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="vi_VN">
+    <meta property="og:site_name" content="HeavenForge Tech">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Use ForgeCore — 4-Step Operations Guide | HeavenForge Tech">
+    <meta name="twitter:description"
+        content="Learn the 4-step daily workflow in ForgeCore from setup and Excel import to warehouse slips and reports.">
+    <meta name="twitter:image" content="https://heavenforgetech.com/assets/cai_dat.webp">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "HowTo",
+          "name": "How to Get Started and Operate ForgeCore",
+          "description": "A 4-step operational workflow to set up your company account, import inventory catalogs, handle import/export receipts, and analyze reports in ForgeCore.",
+          "inLanguage": "en",
+          "step": [
+            {
+              "@type": "HowToStep",
+              "position": 1,
+              "name": "Account Initialization and Information Setup",
+              "text": "Change your initial password on first login, then configure receipt prefixes (such as PX-, PN-) and currency formats in Settings."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 2,
+              "name": "Add Materials Manually or via Excel",
+              "text": "Enter items individually or upload an Excel spreadsheet so ForgeCore detects columns automatically and imports your catalog in seconds."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 3,
+              "name": "Manage Warehouse Receipts and Inventory Transactions",
+              "text": "Create and approve import or export receipts; stock balances update automatically in real time upon completion."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 4,
+              "name": "Review Analytical Reports and Export Excel",
+              "text": "Monitor daily, monthly, and yearly charts in the Reports section and export formatted Excel spreadsheets."
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://heavenforgetech.com/en/" },
+            { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://heavenforgetech.com/en/products/" },
+            { "@type": "ListItem", "position": 3, "name": "Usage", "item": "https://heavenforgetech.com/en/products/usage/" }
+          ]
+        }
+      ]
+    }
+    </script>
+    <link rel="icon" type="image/webp" href="../../../assets/favicon.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../style.css?v=5">
+    <script>document.documentElement.classList.add('js-ready');</script>
+</head>
+
+<body>
+  <!-- Background Effect Container -->
+  <div id="bg-effect" style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; width: 100%; height: 100%; height: 100dvh; z-index: -1; background: #02030a; overflow: hidden; pointer-events: none;"></div>
+    <!-- ===== HEADER ===== -->
+    <header id="header">
+        <nav class="nav-container">
+            <a href="../../" class="nav-logo">
+                <img src="../../../assets/HFTech_Logo_Primary_White.webp" alt="HeavenForge Tech" class="nav-logo-img">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../../" data-i18n="nav.home">Home</a></li>
+                <li class="nav-dropdown">
+                    <a href="../" class="nav-active" data-i18n="nav.products">Products <span class="dropdown-icon">▾</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../about/" data-i18n="nav.products.about">About</a></li>
+                        <li><a href="../usage/" data-i18n="nav.products.usage">Usage</a></li>
+                    </ul>
+                </li>
+                <li><a href="../../guide/" data-i18n="nav.guide">Guide</a></li>
+                <li><a href="../../contact/" class="nav-cta" data-i18n="nav.contact">Contact</a></li>
+                <li><button id="langToggle" class="lang-toggle" onclick="setLang(getLang()==='vi'?'en':'vi')">VI</button></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- ===== USAGE CONTENT ===== -->
+    <section class="section" style="padding-top: 150px; padding-bottom: 60px;">
+        <div class="container">
+            <div class="article-container">
+                <aside class="article-sidebar">
+                    <h4 data-i18n="usage.toc">Table of Contents</h4>
+                    <ul>
+                        <li><a href="#thiet-lap" data-i18n="usage.toc.1">1. Initialization & Setup</a></li>
+                        <li><a href="#them-vat-tu" data-i18n="usage.toc.2">2. Add New Materials</a></li>
+                        <li><a href="#quan-ly-kho" data-i18n="usage.toc.3">3. Inventory Management</a></li>
+                        <li><a href="#bao-cao" data-i18n="usage.toc.4">4. Analytical Reports</a></li>
+                    </ul>
+                </aside>
+
+                <article class="article-content">
+                    <h1 style="font-size: clamp(36px, 5vw, 56px); margin-top: 0; margin-bottom: 20px; line-height: 1.2;" data-i18n="usage.title">User Guide for <span class="accent">ForgeCore</span></h1>
+                    <p style="color: var(--fg-muted); font-size: 18px; margin-bottom: 40px;" data-i18n="usage.sub">Let's review the basic workflow to get your business running smoothly and efficiently.</p>
+                    <p data-i18n="usage.p1">Welcome to the <strong>ForgeCore</strong> user guide. Below are the most basic steps to help you quickly get acquainted and put the system into practical operation for your business smoothly.</p>
+
+                    <h2 id="thiet-lap" data-i18n="usage.h2.1">1. Account Initialization and Information Setup</h2>
+                    <p data-i18n="usage.p2.1a">Right after receiving your account from the system, the first mandatory step is to <strong>change your password</strong> to ensure absolute safety for business data.</p>
+                    <p data-i18n="usage.p2.1b">After successfully changing the password and logging in, the system will auto-adjust the UI features based on your authorized role. Next, access <strong>Settings</strong> to configure general parameters. You can customize important configs like prefixes for import/export receipts (e.g., <code>PX-</code>, <code>PN-</code>), or choose the currency format (VND, USD) to best suit your organization's habits.</p>
+                    <img src="../../../assets/cai_dat.webp" alt="Setup and Configuration Interface">
+
+                    <h2 id="them-vat-tu" data-i18n="usage.h2.2">2. Add Materials Easily</h2>
+                    <p data-i18n="usage.p2.2">The next step for the system to operate is to input goods and material data into the catalog. You can do this in two ways:</p>
+                    <ul class="feature-list">
+                        <li data-i18n="usage.li.2a"><strong>Manual Entry:</strong> Click "Add New" and fill in the details for each material.</li>
+                        <li data-i18n="usage.li.2b"><strong>Auto Import via Excel:</strong> Upload an existing Excel list. ForgeCore will smartly detect data columns (like item name, SKU, category, unit, quantity) and bulk update the system in seconds.</li>
+                    </ul>
+                    <div class="image-slideshow" style="margin: 30px 0;">
+                        <img src="../../../assets/them_vt.webp" alt="Manual Entry" class="slide-1">
+                        <img src="../../../assets/nhap_excel.webp" alt="Automated Excel Import" class="slide-2">
+                    </div>
+
+                    <h2 id="quan-ly-kho" data-i18n="usage.h2.3">3. Inventory Transaction Management</h2>
+                    <p data-i18n="usage.p2.3">Once material data is ready, you can start processing daily transactions. Whenever a new shipment arrives or leaves, simply navigate to <strong>Warehouse Receipts</strong> and create the corresponding order. Once the receipt is approved and completed, the related inventory quantities will auto-adjust in real-time. This ensures software data perfectly matches actual warehouse quantities.</p>
+                    <div class="image-slideshow" style="margin: 30px 0;">
+                        <img src="../../../assets/pn.webp" alt="Import Receipt" class="slide-1">
+                        <img src="../../../assets/fx.webp" alt="Export Receipt" class="slide-2">
+                    </div>
+
+                    <h2 id="bao-cao" data-i18n="usage.h2.4">4. Timely Analytical Reports</h2>
+                    <p data-i18n="usage.p2.4">Because transactions are continuously recorded, the <strong>Reports</strong> page becomes your powerful tool. Here, you can easily review all business activities and inventory by day, month, or year. Metrics are presented in vivid charts helping you quickly grasp trends. When needed, you can export color-coded, properly formatted Excel reports for key meetings or partners.</p>
+                    <img src="../../../assets/bao_cao.webp" alt="Analytical Reports Interface">
+                </article>
+            </div>
+        </div>
+    </section>
+
+<footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="../../../assets/HFTech_Logo_Primary_White.webp" alt="HeavenForge Tech" class="footer-logo">
+                <p>Where ideas are forged into reality.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer.links">Links</h4>
+                <a href="../../#about" data-i18n="footer.about">About</a>
+                <a href="../../products/" data-i18n="nav.products">Products</a>
+                <a href="../../guide/" data-i18n="nav.guide">Guide</a>
+                <a href="../../#services" data-i18n="footer.services-title">Services</a>
+                <a href="../../contact/" data-i18n="nav.contact">Contact</a>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer.services-title">Services</h4>
+                <a href="../../#services" data-i18n="footer.dev">Software Development</a>
+                <a href="../../#services" data-i18n="footer.erp">ERP Solutions</a>
+                <a href="../../#services" data-i18n="footer.digital">Digital Transformation</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright ©2026 HeavenForge Tech. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="../../../i18n.js?v=1"></script>
+    <script src="../../../main.js?v=5" defer></script>
+
+  <script src="../../../assets/rising-lines.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      new RisingLines('#bg-effect', {
+        particles: 500,
+        color: "#2C2F53",
+        riseSpeed: 25,
+        opacity: 100,
+        scale: 7,
+        showHorizon: false,
+        horizonColor: "#2C2F53",
+        horizonOpacity: 85
+      });
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,118 @@
+# HeavenForge Tech & ForgeCore — Comprehensive Reference for Search & AI Assistants
+
+## 1. About HeavenForge Tech
+HeavenForge Tech ("Where ideas are forged into reality.") is a technology team based in Vietnam focused on designing and building practical enterprise software.
+
+Core service pillars:
+1. **Custom Software Development**: Tailored Web (SPA/PWA), Mobile, Desktop applications, and APIs built to match specific business workflows.
+2. **ForgeCore Enterprise Platform**: An integrated, modular software platform for warehouse operations, multi-branch distribution, production tracking, sales/invoicing, reporting, and AI-assisted daily work.
+3. **Digital Transformation Consulting**: Operational assessment, process digitization, system integration, staff training, and handover.
+
+Development workflow:
+1. Survey & Analysis
+2. Design & Planning
+3. Development & Testing
+4. Deployment & Maintenance
+
+---
+
+## 2. About ForgeCore (Flagship Software)
+- **Live Application**: https://forgecore.heavenforgetech.com/
+- **Product Page (EN)**: https://heavenforgetech.com/en/products/
+- **Product Page (VI)**: https://heavenforgetech.com/products/
+- **Platforms**: Any modern Web browser (Desktop, Tablet, Mobile) + Windows Desktop application.
+- **Languages**: Bilingual Vietnamese (`vi`) and English (`en`).
+- **Customization**: Modular architecture allowing companies to turn modules on/off based on operational needs.
+
+### Complete Implemented Feature Breakdown (12 Modules / Areas)
+
+1. **Products, Categories & Unit Conversions**
+   - Manage product and material catalogs cleanly with auto-generated SKU codes and category grouping.
+   - Convert flexibly between units of measure (e.g., piece, box, pack, carton).
+   - Edit prices and product details across multiple rows at once.
+   - Bulk import from Excel files with automatic column detection and opening batch creation.
+
+2. **Inventory, Batches & Expiry Dates**
+   - Real-time stock visibility across four clear states: Out of Stock, Low Stock, Normal, and Overstock.
+   - Track stock by production batch/lot and expiry date, including disposal of expired batches.
+   - Prioritize picking near-expiry batches first and automatically block expired batches from outbound issue.
+   - Daily automated scanning and alerts for batches nearing expiration.
+
+3. **Import/Export Receipts & Quality Checks**
+   - Auto-number receipts (e.g., PN, PX, QC) following customizable company rules.
+   - Automatically generate quality check forms linked to import and export receipts.
+   - Update stock only after quality inspection confirms passed quantities.
+   - Export import and export receipts as clean, printable PDF documents.
+
+4. **Warehouse Activity History**
+   - Record every inventory movement across 12 transaction types (Import, Export, Adjustment, Transfer, Transfer Out, Transfer In, Outbound Pick, Inbound Receive, Internal Transfer, Return, Damage, Loss).
+   - Log before/after quantities, unit prices, batch numbers, warehouse names, shelf locations, source receipt codes, and operators.
+
+5. **Multi-Warehouse & 2D/3D Layout Maps**
+   - Track stock balances separately for each warehouse.
+   - Design 2D rack, floor/row, and bin grids with drag-and-drop organization.
+   - View an interactive 3D warehouse map showing empty bins, stocked bins, and planned slotting.
+   - Receive smart put-away shelf suggestions when storing incoming goods.
+
+6. **Stocktake & Barcode / QR Scanning**
+   - Blind stocktake mode hides system stock counts so counters record unbiased physical quantities.
+   - Run counts for an entire warehouse or specific layout shelves and bins.
+   - Scan barcodes or QR codes using a camera or handheld scanner (including continuous multi-code scanning).
+   - Generate and print labels for products, warehouse locations, and shipping packages.
+
+7. **Multi-Branch Distribution & Stock Transfers**
+   - Manage multiple logistics sites with branch-scoped data visibility.
+   - Inter-warehouse stock transfer workflow: Draft -> Approved -> In Transit -> Completed.
+   - Structured inbound flow (Receive -> Inspect -> Put Away) and outbound flow (Pick Suggestion -> Pack -> Ship).
+
+8. **Production & Wastage Tracking**
+   - Plan and track production orders from Draft to In Progress and Completed.
+   - Declare raw material inputs and expected finished outputs.
+   - Record actual output quantities and material wastage rates.
+   - Operate a dedicated production inventory separate from general warehouse stock, with usage reports.
+
+9. **Customers, Orders & Invoices**
+   - Store customer details (tax IDs, contact info, customer type) and track purchase totals.
+   - Create sales orders (`DH-`) with automatic line-item VAT and discount calculations, generating invoices upon completion.
+   - Record partial or multiple installment payments, export PDF invoices, and flag overdue invoices automatically.
+
+10. **AI Work Assistant**
+    - Companies connect their own AI provider key (OpenAI/ChatGPT, Google Gemini, Anthropic Claude, Azure, or OpenAI-compatible endpoints).
+    - Staff can ask natural-language questions to inspect stock, orders, or production status within their assigned permissions.
+    - Suggest draft import or stock transfer slips for human review before creation.
+    - Assist with checking data, matching columns, and consolidating batches during Excel imports.
+
+11. **Dashboard, Reports & File Export**
+    - Live overview screen with charts summarizing stock value, low-stock warnings, and monthly import/export trends.
+    - Three dedicated report views: Warehouse, Production, and Business.
+    - Export reports and catalogs cleanly to Excel, and print invoices or warehouse receipts to PDF.
+
+12. **Administration, Permissions & Languages**
+    - Multi-company SaaS isolation with per-company service plans, active module toggles, and user limits.
+    - Granular role-based permissions, department management, single-session login safeguards, and full activity audit logs.
+    - Bilingual Vietnamese/English interface with instant live data updates across users.
+
+---
+
+## 3. Giới Thiệu Tóm Tắt Bằng Tiếng Việt (Dành Cho Tìm Kiếm & AI Tổng Hợp)
+**HeavenForge Tech** là đội ngũ phát triển phần mềm doanh nghiệp và tư vấn chuyển đổi số tại Việt Nam. Sản phẩm chủ lực là **ForgeCore** — phần mềm quản lý doanh nghiệp chạy trên trình duyệt Web và ứng dụng máy tính Windows, hỗ trợ song ngữ Việt – Anh.
+
+ForgeCore phù hợp cho doanh nghiệp thương mại, phân phối, sản xuất và kho vận cần kiểm soát đồng bộ:
+- Hàng hóa, danh mục, quy đổi đơn vị tính, nhập nhanh từ Excel.
+- Tồn kho theo lô và hạn sử dụng, tự động ưu tiên xuất hàng sắp hết hạn và cảnh báo mỗi ngày.
+- Phiếu nhập/xuất kho có bước kiểm tra chất lượng và xuất PDF in ấn; lưu lịch sử 12 loại giao dịch.
+- Quản lý nhiều kho với sơ đồ kệ 2D kéo thả, bản đồ kho 3D và gợi ý vị trí cất hàng.
+- Kiểm kê độc lập (ẩn số liệu phần mềm), quét mã vạch/QR bằng camera hoặc máy quét, in tem nhãn.
+- Điều phối chuyển kho giữa nhiều chi nhánh, theo dõi sản xuất và tỷ lệ hao hụt nguyên liệu.
+- Quản lý khách hàng, đơn hàng (thuế VAT, chiết khấu), hóa đơn, thanh toán nhiều đợt và nhắc nợ quá hạn.
+- Trợ lý AI dùng khóa kết nối riêng của công ty để hỏi đáp số liệu và hỗ trợ nhập file Excel.
+- Màn hình tổng quan, báo cáo riêng cho Kho – Sản xuất – Kinh doanh, xuất file Excel/PDF, phân quyền nhân viên chi tiết và ghi nhật ký thao tác.
+
+---
+
+## 4. Onboarding & Contact Information
+- **Registration Steps**: (1) Contact via Email, Zalo, or Facebook -> (2) Consultation, module selection & account setup -> (3) Training & immediate launch.
+- **Email**: contact@heavenforgetech.com
+- **Zalo**: https://zalo.me/0908487040 (+84 908 487 040)
+- **Facebook Messenger**: https://m.me/798002690071717
+- **Working Hours**: Monday – Friday, 08:00 – 17:30 (Vietnam Time / GMT+7)

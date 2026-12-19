@@ -16,7 +16,10 @@ const TRANSLATIONS = {
   'footer.digital': { vi: 'Chuyển đổi số', en: 'Digital Transformation' },
 
   // ===== INDEX PAGE =====
-  'hero.desc': { vi: 'HeavenForge Tech là đội ngũ chuyên sâu về thiết kế và phát triển phần mềm doanh nghiệp. Sản phẩm chủ lực của chúng tôi là ForgeCore — nền tảng ERP hiện đại, cùng các dịch vụ gia công và tư vấn chuyển đổi số toàn diện.', en: 'HeavenForge Tech is a specialized team in designing and developing enterprise software. Our flagship product is ForgeCore — a modern ERP platform, along with custom development and comprehensive digital transformation consulting services.' },
+  'hero.desc': {
+    vi: 'HeavenForge Tech chuyên phát triển phần mềm doanh nghiệp và tư vấn chuyển đổi số. Sản phẩm chủ lực ForgeCore giúp doanh nghiệp quản lý trọn vẹn kho hàng, sơ đồ kho 2D/3D, sản xuất, bán hàng, báo cáo và trợ lý AI.',
+    en: 'HeavenForge Tech specializes in enterprise software development and digital transformation. Our flagship product, ForgeCore, unifies warehouse management, 2D/3D rack layouts, production, sales, reporting, and an AI work assistant.'
+  },
   'hero.btn.services': { vi: 'Khám phá dịch vụ', en: 'Explore Services' },
   'hero.btn.contact': { vi: 'Liên hệ ngay', en: 'Contact Us' },
 
@@ -51,13 +54,13 @@ const TRANSLATIONS = {
   },
   'services.erp.title': { vi: 'Giải Pháp ERP — ForgeCore', en: 'ERP Solution — ForgeCore' },
   'services.erp.desc': {
-    vi: 'Hệ thống <strong>ForgeCore</strong> quản lý toàn bộ hoạt động doanh nghiệp: kho hàng, bán hàng, đơn hàng, hóa đơn — tích hợp trên một nền tảng duy nhất, đa thiết bị.',
-    en: 'The <strong>ForgeCore</strong> system manages all business operations: warehouse, sales, orders, invoices — integrated on a single, multi-device platform.'
+    vi: 'Hệ thống <strong>ForgeCore</strong> quản lý đồng bộ kho hàng, luân chuyển nhiều chi nhánh, sản xuất, đơn hàng, hóa đơn và báo cáo — kèm trợ lý AI hỗ trợ công việc hằng ngày.',
+    en: 'The <strong>ForgeCore</strong> platform unifies warehouse operations, multi-site distribution, production, orders, invoices, and reports — with a built-in AI work assistant.'
   },
-  'services.erp.1': { vi: 'Quản lý Kho & Xuất nhập kho', en: 'Warehouse & Import/Export Management' },
-  'services.erp.2': { vi: 'Đơn hàng, Hóa đơn & Khách hàng', en: 'Orders, Invoices & Customers' },
-  'services.erp.3': { vi: 'Phân quyền & Bảo mật dữ liệu', en: 'Authorization & Data Security' },
-  'services.erp.4': { vi: 'Báo cáo & Thống kê trực quan', en: 'Reports & Visual Analytics' },
+  'services.erp.1': { vi: 'Quản lý Kho, Lô hàng & Sơ đồ 2D/3D', en: 'Warehouse, Batches & 2D/3D Layout' },
+  'services.erp.2': { vi: 'Sản xuất, Đơn hàng, Hóa đơn & Khách hàng', en: 'Production, Orders, Invoices & Customers' },
+  'services.erp.3': { vi: 'Phân quyền chi tiết & Bảo mật dữ liệu', en: 'Role-Based Access & Data Security' },
+  'services.erp.4': { vi: 'Báo cáo trực quan, Xuất Excel / PDF & AI', en: 'Visual Reports, Excel / PDF & AI Assistant' },
   'services.digi.title': { vi: 'Tư Vấn Chuyển Đổi Số', en: 'Digital Transformation Consulting' },
   'services.digi.desc': {
     vi: 'Đánh giá hiện trạng, xây dựng lộ trình và triển khai chuyển đổi số toàn diện giúp doanh nghiệp nâng cao năng lực cạnh tranh.',
@@ -101,12 +104,12 @@ const TRANSLATIONS = {
     vi: 'Phần mềm quản lý doanh nghiệp được thiết kế dành riêng cho thị trường Việt Nam.',
     en: 'Enterprise management software designed specifically for the Vietnamese market.'
   },
-  'product.name': { vi: 'ForgeCore — Quản Lý Kho & Bán Hàng', en: 'ForgeCore — Warehouse & Sales Management' },
+  'product.name': { vi: 'ForgeCore — Quản Lý Kho, Sản Xuất & Bán Hàng', en: 'ForgeCore — Warehouse, Production & Sales' },
   'product.desc': {
-    vi: 'Hệ thống quản lý toàn diện giúp doanh nghiệp kiểm soát kho hàng, theo dõi xuất nhập, quản lý đơn hàng và báo cáo doanh thu — tất cả trên một nền tảng duy nhất.',
-    en: 'A comprehensive management system helping businesses control inventory, track imports/exports, manage orders and revenue reports — all on a single platform.'
+    vi: 'Phần mềm quản lý doanh nghiệp toàn diện: theo dõi tồn kho và hạn sử dụng, xem sơ đồ kho 2D/3D, quét mã vạch kiểm kê, theo dõi sản xuất, xử lý đơn hàng – hóa đơn và hỏi đáp nhanh cùng trợ lý AI trên Web & Windows.',
+    en: 'All-in-one business management software: track real-time stock and expiry dates, explore 2D/3D warehouse maps, scan barcodes for stocktakes, monitor production, manage orders & invoices, and ask an AI assistant across Web & Windows.'
   },
-  'product.badge.1': { vi: 'Đa nền tảng', en: 'Multi-platform' },
+  'product.badge.1': { vi: 'Web & Windows', en: 'Web & Windows' },
   'product.badge.2': { vi: 'Bảo mật cao', en: 'High Security' },
   'product.badge.3': { vi: 'Tùy chỉnh linh hoạt', en: 'Highly Customizable' },
   'product.btn': { vi: 'Xem chi tiết sản phẩm', en: 'View Product Details' },
@@ -144,8 +147,8 @@ const TRANSLATIONS = {
   'products.hero.label': { vi: 'FORGECORE', en: 'FORGECORE' },
   'products.hero.title': { vi: 'Phần Mềm Quản Lý<br><span class="accent">Doanh Nghiệp</span>', en: 'Enterprise<br><span class="accent">Management</span> Software' },
   'products.hero.desc': {
-    vi: 'Một nền tảng duy nhất — quản lý toàn bộ hoạt động kinh doanh, từ kho hàng, bán hàng, nhân sự đến tài chính và sản xuất.',
-    en: 'A single platform — managing all business operations, from warehouse, sales, HR to finance and production.'
+    vi: 'Một nền tảng duy nhất — giúp bạn quản lý trọn vẹn từ kho hàng, luân chuyển hàng hóa, sản xuất đến bán hàng, báo cáo và trợ lý AI hỗ trợ công việc.',
+    en: 'A single platform — helping you smoothly manage everything from warehouse, distribution, and production to sales, reports, and an AI work assistant.'
   },
   'products.hero.btn.access': { vi: 'Truy cập ForgeCore', en: 'Access ForgeCore' },
   'products.hero.btn.features': { vi: 'Xem tính năng', en: 'View Features' },
@@ -154,69 +157,158 @@ const TRANSLATIONS = {
   'products.overview.label': { vi: 'TỔNG QUAN', en: 'OVERVIEW' },
   'products.overview.title': { vi: 'Hệ Thống Quản Lý Toàn Diện', en: 'Comprehensive Management System' },
   'products.overview.sub': {
-    vi: 'Được thiết kế dành riêng cho doanh nghiệp Việt Nam — linh hoạt, dễ tùy chỉnh, vận hành ổn định và bảo mật cao.',
-    en: 'Designed specifically for Vietnamese businesses — flexible, customizable, stable operation and high security.'
+    vi: 'Được thiết kế dành riêng cho doanh nghiệp Việt Nam — dễ sử dụng, linh hoạt tùy chỉnh, vận hành ổn định và bảo mật cao.',
+    en: 'Designed for businesses — easy to use, flexible to customize, reliable in daily operation, and highly secure.'
   },
   'products.ov.1.title': { vi: 'Tích hợp đa module', en: 'Multi-module Integration' },
   'products.ov.1.desc': {
-    vi: 'Tất cả các phân hệ được kết nối chặt chẽ trên một nền tảng, giảm thiểu nhập liệu trùng lặp và đồng bộ dữ liệu real-time.',
-    en: 'All modules tightly connected on one platform, minimizing duplicate data entry with real-time synchronization.'
+    vi: 'Các bộ phận kho hàng, vận chuyển, sản xuất, bán hàng và báo cáo được kết nối trên cùng một hệ thống, giảm nhập liệu trùng lặp và cập nhật số liệu tức thì.',
+    en: 'Warehouse, distribution, production, sales, and reporting work together on one platform — reducing duplicate data entry and updating numbers instantly.'
   },
   'products.ov.2.title': { vi: 'Tùy chỉnh theo nghiệp vụ', en: 'Business Customization' },
   'products.ov.2.desc': {
-    vi: 'Hệ thống được thiết kế modular, cho phép bật/tắt tính năng và tùy chỉnh quy trình theo đặc thù riêng của từng doanh nghiệp.',
-    en: 'Modular system design allowing feature toggle and workflow customization for each business\'s unique needs.'
+    vi: 'Dễ dàng bật hoặc tắt từng phân hệ theo nhu cầu, phân quyền chi tiết cho nhân viên và tùy chỉnh quy định đánh mã phiếu theo thói quen công ty.',
+    en: 'Easily turn modules on or off as needed, assign clear staff permissions, and customize receipt code rules to fit how your company works.'
   },
-  'products.ov.3.title': { vi: 'Đa nền tảng', en: 'Multi-platform' },
+  'products.ov.3.title': { vi: 'Web & Ứng dụng Windows', en: 'Web & Windows App' },
   'products.ov.3.desc': {
-    vi: 'Truy cập hệ thống mọi lúc, mọi nơi qua Web, Mobile và Desktop — đảm bảo hoạt động liền mạch trên mọi thiết bị.',
-    en: 'Access the system anytime, anywhere via Web, Mobile and Desktop — ensuring seamless operation across all devices.'
+    vi: 'Sử dụng ngay trên trình duyệt web (máy tính, máy tính bảng, điện thoại) hoặc cài đặt ứng dụng dành cho máy tính Windows — làm việc mọi lúc, mọi nơi.',
+    en: 'Use directly in a web browser (computer, tablet, phone) or install the Windows desktop app — work smoothly from anywhere.'
   },
 
   'products.features.label': { vi: 'TÍNH NĂNG', en: 'FEATURES' },
   'products.features.title': { vi: 'Tính Năng Đã Triển Khai', en: 'Deployed Features' },
-  
-  'products.feat.1.title': { vi: 'Quản lý Kho & Xuất nhập', en: 'Warehouse & Import/Export Management' },
-  'products.feat.1.desc': { vi: 'Theo dõi tồn kho real-time, quản lý xuất nhập kho, kiểm kê, cảnh báo hết hàng và quản lý đa kho.', en: 'Track inventory in real-time, manage import/export, inventory counts, out-of-stock alerts and multi-warehouse management.' },
-  'products.feat.1.l1': { vi: 'Quản lý đa kho, đa vị trí', en: 'Multi-warehouse, multi-location' },
-  'products.feat.1.l2': { vi: 'Xuất/Nhập kho tự động', en: 'Automated import/export' },
-  'products.feat.1.l3': { vi: 'Kiểm kê & Cảnh báo tồn kho', en: 'Inventory count & alerts' },
-  'products.feat.1.l4': { vi: 'Báo cáo xuất nhập tồn', en: 'Import/Export/Inventory reports' },
+  'products.features.sub': {
+    vi: 'Bộ công cụ đầy đủ giúp doanh nghiệp quản lý gọn gàng từ hàng hóa trong kho, sản xuất đến đơn hàng và doanh thu.',
+    en: 'A complete toolkit helping businesses neatly manage everything from warehouse stock and production to customer orders and revenue.'
+  },
 
-  'products.feat.2.title': { vi: 'Báo cáo & Thống kê', en: 'Reports & Analytics' },
-  'products.feat.2.desc': { vi: 'Dashboard trực quan, báo cáo tự động, phân tích dữ liệu giúp ban lãnh đạo ra quyết định nhanh chóng.', en: 'Visual dashboard, automated reports, data analysis helping leaders make quick decisions.' },
-  'products.feat.2.l1': { vi: 'Dashboard real-time', en: 'Real-time dashboard' },
-  'products.feat.2.l2': { vi: 'Báo cáo tùy chỉnh', en: 'Customizable reports' },
-  'products.feat.2.l3': { vi: 'Xuất Excel / PDF', en: 'Export to Excel / PDF' },
-  'products.feat.2.l4': { vi: 'Phân tích xu hướng kinh doanh', en: 'Business trend analysis' },
+  'products.feat.1.title': { vi: 'Sản phẩm, Danh mục & Đơn vị tính', en: 'Products, Categories & Units' },
+  'products.feat.1.desc': {
+    vi: 'Lưu trữ thông tin hàng hóa và vật tư gọn gàng. Tự động tạo mã hàng, quy đổi nhiều đơn vị tính và nhập nhanh danh sách từ file Excel.',
+    en: 'Keep product and material records organized. Automatically create item codes, convert between units, and import lists quickly from Excel.'
+  },
+  'products.feat.1.l1': { vi: 'Tự động tạo mã SKU và phân nhóm danh mục', en: 'Auto-generate SKU codes and organize by category' },
+  'products.feat.1.l2': { vi: 'Quy đổi đơn vị tính linh hoạt (thùng, hộp, cái...)', en: 'Flexible unit conversions (box, pack, piece...)' },
+  'products.feat.1.l3': { vi: 'Sửa nhanh giá và thông tin nhiều mặt hàng cùng lúc', en: 'Quickly edit prices and details for multiple items at once' },
+  'products.feat.1.l4': { vi: 'Nhập hàng loạt từ Excel, tự nhận diện cột dữ liệu', en: 'Bulk import from Excel with automatic column matching' },
 
-  'products.feat.3.title': { vi: 'Quản lý Sản phẩm & Vật tư', en: 'Product & Material Management' },
-  'products.feat.3.desc': { vi: 'Quản lý danh mục sản phẩm, vật tư, nguyên liệu toàn diện với mã SKU tự động, phân loại danh mục và hỗ trợ nhập hàng loạt từ Excel.', en: 'Comprehensive product and material catalog management with auto SKU generation, categorization and Excel import.' },
-  'products.feat.3.l1': { vi: 'Tự động sinh mã SKU', en: 'Auto SKU generation' },
-  'products.feat.3.l2': { vi: 'Phân loại theo danh mục', en: 'Category classification' },
-  'products.feat.3.l3': { vi: 'Nhập hàng loạt từ Excel', en: 'Bulk import from Excel' },
-  'products.feat.3.l4': { vi: 'Cảnh báo sắp hết & đã hết hàng', en: 'Low stock & out of stock alerts' },
+  'products.feat.2.title': { vi: 'Tồn kho, Lô hàng & Hạn sử dụng', en: 'Inventory, Batches & Expiry Dates' },
+  'products.feat.2.desc': {
+    vi: 'Theo dõi số lượng hàng còn trong kho theo thời gian thực và từng lô sản xuất. Ưu tiên xuất hàng sắp hết hạn trước và tự động cảnh báo hàng tồn thấp.',
+    en: 'Track real-time stock quantities and individual batches. Automatically pick items closest to expiry first and alert on low stock.'
+  },
+  'products.feat.2.l1': { vi: 'Hiển thị rõ: Hết hàng, Sắp hết, Bình thường, Tồn dư', en: 'Clear status tags: Out of Stock, Low, Normal, Overstock' },
+  'products.feat.2.l2': { vi: 'Theo dõi từng lô hàng, ngày hết hạn và hủy lô quá hạn', en: 'Track batches, expiry dates, and dispose of expired stock' },
+  'products.feat.2.l3': { vi: 'Ưu tiên xuất lô gần hạn trước, chặn xuất lô hết hạn', en: 'Prioritize near-expiry batches first and block expired ones' },
+  'products.feat.2.l4': { vi: 'Tự động quét và nhắc nhở lô sắp hết hạn mỗi ngày', en: 'Daily automatic scan and alerts for expiring batches' },
 
-  'products.feat.4.title': { vi: 'Phiếu Nhập & Xuất Kho', en: 'Import & Export Receipts' },
-  'products.feat.4.desc': { vi: 'Tạo và quản lý phiếu nhập/xuất kho chuyên nghiệp với quy trình duyệt phiếu, tự động cập nhật tồn kho và thống kê giá trị theo thời gian.', en: 'Create and manage receipts professionally with approval workflow, auto inventory updates and value tracking.' },
-  'products.feat.4.l1': { vi: 'Tạo mã phiếu tự động (PN-, PX-)', en: 'Auto receipt ID (PN-, PX-)' },
-  'products.feat.4.l2': { vi: 'Quy trình duyệt: Chờ → Hoàn thành / Hủy', en: 'Approval: Pending → Complete / Cancel' },
-  'products.feat.4.l3': { vi: 'Thống kê giá trị nhập/xuất theo tháng', en: 'Monthly import/export value stats' },
-  'products.feat.4.l4': { vi: 'Lọc phiếu theo khoảng thời gian', en: 'Filter receipts by date range' },
+  'products.feat.3.title': { vi: 'Phiếu Nhập, Xuất & Kiểm tra Chất lượng', en: 'Receipts & Quality Check' },
+  'products.feat.3.desc': {
+    vi: 'Lập phiếu nhập/xuất kho nhanh chóng với mã phiếu tự động, gắn kèm bước kiểm tra chất lượng hàng hóa và xuất file PDF rõ ràng để in ấn.',
+    en: 'Create import and export receipts quickly with automatic numbering, built-in quality checks, and clean PDF export for printing.'
+  },
+  'products.feat.3.l1': { vi: 'Tự động đánh mã phiếu (PN, PX, QC) theo mẫu tùy chỉnh', en: 'Auto-number receipts (PN, PX, QC) with custom formats' },
+  'products.feat.3.l2': { vi: 'Tự tạo phiếu kiểm tra chất lượng gắn với phiếu nhập/xuất', en: 'Auto-create quality check forms linked to receipts' },
+  'products.feat.3.l3': { vi: 'Chỉ cộng/trừ kho khi hàng đã qua kiểm tra đạt chuẩn', en: 'Only update stock after items pass quality inspection' },
+  'products.feat.3.l4': { vi: 'Xuất phiếu nhập, phiếu xuất ra file PDF để in ấn', en: 'Export import and export receipts as printable PDFs' },
 
-  'products.feat.5.title': { vi: 'Quản lý Người dùng & Phân quyền', en: 'User & Role Management' },
-  'products.feat.5.desc': { vi: 'Hệ thống phân quyền theo vai trò (RBAC) chi tiết, hỗ trợ multi-tenant, kiểm soát truy cập từng tính năng và đảm bảo an toàn dữ liệu doanh nghiệp.', en: 'Detailed Role-Based Access Control (RBAC), multi-tenant support, feature-level access control ensuring data security.' },
-  'products.feat.5.l1': { vi: 'Phân quyền RBAC theo vai trò', en: 'Role-Based Access Control' },
-  'products.feat.5.l2': { vi: 'Quản lý trạng thái tài khoản', en: 'Account status management' },
-  'products.feat.5.l3': { vi: 'Audit log theo dõi hành vi', en: 'Audit logs for tracking actions' },
-  'products.feat.5.l4': { vi: 'Hỗ trợ multi-tenant', en: 'Multi-tenant support' },
+  'products.feat.4.title': { vi: 'Lịch sử Giao dịch Kho', en: 'Warehouse Activity History' },
+  'products.feat.4.desc': {
+    vi: 'Ghi chép lại đầy đủ mọi lần hàng vào, hàng ra hoặc điều chỉnh số lượng với 12 loại giao dịch. Dễ dàng kiểm tra lại hàng hóa thay đổi khi nào và do ai thực hiện.',
+    en: 'Keep a full record of every stock movement across 12 transaction types. Easily review when quantities changed and who handled them.'
+  },
+  'products.feat.4.l1': { vi: 'Phân biệt 12 loại: Nhập, Xuất, Chuyển kho, Trả hàng, Hư hỏng...', en: '12 types: In, Out, Transfer, Return, Damage, Loss, and more' },
+  'products.feat.4.l2': { vi: 'Lưu rõ số lượng trước và sau mỗi lần thay đổi', en: 'Record quantities before and after every change' },
+  'products.feat.4.l3': { vi: 'Gắn kèm thông tin số lô, tên kho và vị trí kệ chứa', en: 'Include batch number, warehouse name, and shelf bin' },
+  'products.feat.4.l4': { vi: 'Tra cứu nhanh theo mã phiếu, thời gian và người tạo', en: 'Search quickly by receipt code, date, and operator' },
 
-  'products.feat.6.title': { vi: 'Giao dịch Kho & Lịch sử', en: 'Inventory Transactions & History' },
-  'products.feat.6.desc': { vi: 'Ghi nhận toàn bộ lịch sử nhập/xuất/điều chỉnh kho với 7 loại giao dịch. Tra cứu theo sản phẩm, khoảng thời gian và truy vết nguồn gốc phiếu.', en: 'Record all inventory history with 7 transaction types. Search by product, time and trace receipt origins.' },
-  'products.feat.6.l1': { vi: '7 loại: Nhập, Xuất, Điều chỉnh, Chuyển, Trả, Hư, Mất', en: '7 types: Import, Export, Adjust, Transfer, Return, Damage, Loss' },
-  'products.feat.6.l2': { vi: 'Ghi nhận số lượng trước/sau mỗi giao dịch', en: 'Record qty before/after transaction' },
-  'products.feat.6.l3': { vi: 'Tra cứu theo sản phẩm & thời gian', en: 'Search by product & time' },
-  'products.feat.6.l4': { vi: 'Truy vết người thực hiện', en: 'Trace transaction author' },
+  'products.feat.5.title': { vi: 'Quản lý Nhiều Kho & Sơ đồ 2D/3D', en: 'Multi-Warehouse & 2D/3D Map' },
+  'products.feat.5.desc': {
+    vi: 'Quản lý nhiều kho hàng cùng lúc với số liệu tồn kho riêng biệt. Xem sơ đồ từng dãy kệ, tầng, hộc chứa dạng bảng 2D hoặc mô hình 3D trực quan.',
+    en: 'Manage multiple warehouses at once with separate stock counts. View racks, shelves, and bins in an interactive 2D grid or 3D warehouse map.'
+  },
+  'products.feat.5.l1': { vi: 'Theo dõi tồn kho tách biệt cho từng kho hàng', en: 'Track stock balances separately for each warehouse' },
+  'products.feat.5.l2': { vi: 'Thiết kế sơ đồ dãy, tầng, ô chứa 2D — kéo thả sắp xếp dễ dàng', en: 'Design 2D rack and bin layouts with easy drag-and-drop' },
+  'products.feat.5.l3': { vi: 'Xem mô hình kho 3D để biết ô còn trống hay đang chứa hàng', en: 'Explore a 3D warehouse view showing empty and stocked bins' },
+  'products.feat.5.l4': { vi: 'Tự động gợi ý vị trí cất hàng phù hợp nhất khi nhập kho', en: 'Smart suggestions for the best shelf spot when storing goods' },
+
+  'products.feat.6.title': { vi: 'Kiểm kê Kho & Quét Mã vạch / QR', en: 'Stocktake & Barcode / QR Scan' },
+  'products.feat.6.desc': {
+    vi: 'Tổ chức kiểm đếm hàng thực tế trong kho nhanh và chính xác. Hỗ trợ quét mã vạch bằng camera điện thoại, máy quét cầm tay và in tem nhãn dán hàng hóa.',
+    en: 'Count physical warehouse stock quickly and accurately. Supports barcode scanning via phone camera or handheld scanner, plus instant label printing.'
+  },
+  'products.feat.6.l1': { vi: 'Kiểm kê độc lập: ẩn số liệu phần mềm để đếm trung thực', en: 'Blind count mode: hides system stock numbers during counting' },
+  'products.feat.6.l2': { vi: 'Kiểm kê toàn bộ kho hoặc chọn từng khu vực, từng dãy kệ', en: 'Count an entire warehouse or specific shelves and bins' },
+  'products.feat.6.l3': { vi: 'Quét mã vạch / QR qua camera hoặc máy quét (nhiều mã liên tục)', en: 'Scan Barcode / QR via camera or scanner (batch scanning)' },
+  'products.feat.6.l4': { vi: 'Tạo và in tem nhãn cho sản phẩm, kệ kho và đơn giao hàng', en: 'Create and print labels for products, shelves, and shipping' },
+
+  'products.feat.7.title': { vi: 'Điều phối & Luân chuyển Hàng hóa', en: 'Distribution & Stock Transfers' },
+  'products.feat.7.desc': {
+    vi: 'Quản lý việc chuyển hàng giữa các kho hoặc giữa các chi nhánh. Theo dõi chặt chẽ từng bước từ lúc nhận hàng, kiểm tra, cất vào kệ đến khi đóng gói giao đi.',
+    en: 'Manage goods movement between warehouses or branches. Track every step from receiving, inspection, and put-away to packing and delivery.'
+  },
+  'products.feat.7.l1': { vi: 'Quản lý nhiều chi nhánh và giới hạn quyền xem theo chi nhánh', en: 'Manage multiple branches with site-based access control' },
+  'products.feat.7.l2': { vi: 'Lệnh chuyển kho: Tạo phiếu → Duyệt → Đang chuyển → Hoàn thành', en: 'Stock transfers: Draft → Approve → In Transit → Completed' },
+  'products.feat.7.l3': { vi: 'Quy trình nhập kho: Nhận hàng → Kiểm tra → Cất vào vị trí', en: 'Receiving flow: Receive → Inspect → Put away on shelves' },
+  'products.feat.7.l4': { vi: 'Quy trình xuất kho: Gợi ý vị trí lấy → Đóng gói → Giao vận', en: 'Shipping flow: Pick suggestion → Pack → Ship out' },
+
+  'products.feat.8.title': { vi: 'Quản lý Sản xuất & Hao hụt', en: 'Production & Wastage Tracking' },
+  'products.feat.8.desc': {
+    vi: 'Lập kế hoạch sản xuất, theo dõi nguyên vật liệu đầu vào và thành phẩm tạo ra. Ghi nhận lượng hao hụt thực tế và quản lý kho phục vụ sản xuất riêng biệt.',
+    en: 'Plan production runs, track raw materials used and finished goods produced. Record actual wastage and keep a dedicated production store.'
+  },
+  'products.feat.8.l1': { vi: 'Theo dõi tiến độ lệnh sản xuất: Nháp → Đang làm → Hoàn thành', en: 'Track production progress: Draft → In Progress → Completed' },
+  'products.feat.8.l2': { vi: 'Khai báo danh sách nguyên liệu cần dùng và thành phẩm dự kiến', en: 'Define required raw materials and expected finished outputs' },
+  'products.feat.8.l3': { vi: 'Tính toán số lượng làm ra thực tế và tỷ lệ hao hụt nguyên liệu', en: 'Track actual output quantities and material wastage rates' },
+  'products.feat.8.l4': { vi: 'Kho nguyên liệu sản xuất riêng và báo cáo tiêu hao theo kỳ', en: 'Dedicated production inventory and period usage reports' },
+
+  'products.feat.9.title': { vi: 'Khách hàng, Đơn hàng & Hóa đơn', en: 'Customers, Orders & Invoices' },
+  'products.feat.9.desc': {
+    vi: 'Lưu thông tin khách hàng, tạo đơn đặt hàng kèm thuế và chiết khấu, tự động xuất hóa đơn khi hoàn tất đơn và nhắc nhở khi có hóa đơn quá hạn thanh toán.',
+    en: 'Store customer details, create orders with tax and discounts, auto-generate invoices on completion, and flag overdue payments.'
+  },
+  'products.feat.9.l1': { vi: 'Quản lý thông tin khách hàng, mã số thuế và doanh số mua hàng', en: 'Manage customer profiles, tax IDs, and purchase totals' },
+  'products.feat.9.l2': { vi: 'Tạo đơn hàng (DH-) tự tính thuế VAT, chiết khấu và sinh hóa đơn', en: 'Create orders (DH-) with auto VAT, discounts, and invoicing' },
+  'products.feat.9.l3': { vi: 'Ghi nhận thanh toán nhiều đợt và xuất hóa đơn PDF', en: 'Record partial or multiple payments and export PDF invoices' },
+  'products.feat.9.l4': { vi: 'Tự động kiểm tra và cảnh báo các hóa đơn đã quá hạn', en: 'Automatically detect and warn about overdue invoices' },
+
+  'products.feat.10.title': { vi: 'Trợ lý AI Hỗ trợ Công việc', en: 'AI Work Assistant' },
+  'products.feat.10.desc': {
+    vi: 'Tích hợp trợ lý AI ngay trong phần mềm bằng khóa kết nối riêng của công ty. Hỗ trợ hỏi đáp nhanh số liệu kho, đơn hàng và đọc hiểu file Excel khi nhập liệu.',
+    en: 'Built-in AI assistant using your company\'s own AI key. Ask questions about stock or orders in plain language and get smart help importing Excel files.'
+  },
+  'products.feat.10.l1': { vi: 'Kết nối linh hoạt với ChatGPT (OpenAI), Gemini, Claude, Azure...', en: 'Connect flexibly with ChatGPT (OpenAI), Gemini, Claude, Azure...' },
+  'products.feat.10.l2': { vi: 'Hỏi đáp tự nhiên để tra cứu tồn kho, đơn hàng, lệnh sản xuất', en: 'Ask naturally to look up stock, orders, and production runs' },
+  'products.feat.10.l3': { vi: 'Gợi ý tạo nháp phiếu nhập hoặc chuyển kho để bạn duyệt nhanh', en: 'Suggest draft import or transfer slips for quick approval' },
+  'products.feat.10.l4': { vi: 'Hỗ trợ kiểm tra, ghép cột và gộp lô tự động khi nhập file Excel', en: 'Help check data, match columns, and group batches on Excel import' },
+
+  'products.feat.11.title': { vi: 'Tổng quan, Báo cáo & Xuất File', en: 'Dashboard, Reports & Export' },
+  'products.feat.11.desc': {
+    vi: 'Màn hình tổng quan với biểu đồ cập nhật liên tục. Xem báo cáo chi tiết cho cả Kho, Sản xuất và Bán hàng, đồng thời xuất file Excel hoặc PDF nhanh chóng.',
+    en: 'Live overview screen with up-to-date charts. View detailed reports across Warehouse, Production, and Sales, and export to Excel or PDF in seconds.'
+  },
+  'products.feat.11.l1': { vi: 'Màn hình tổng quan theo dõi tồn kho, nhập/xuất và cảnh báo tức thì', en: 'Live dashboard tracking stock, movements, and instant alerts' },
+  'products.feat.11.l2': { vi: '3 nhóm báo cáo riêng biệt: Kho hàng, Sản xuất và Kinh doanh', en: '3 dedicated report views: Warehouse, Production, and Business' },
+  'products.feat.11.l3': { vi: 'Xuất dữ liệu báo cáo, danh mục ra file Excel gọn đẹp', en: 'Export reports and catalog data cleanly to Excel' },
+  'products.feat.11.l4': { vi: 'Xuất bản in PDF cho hóa đơn, phiếu nhập kho và phiếu xuất kho', en: 'Generate print-ready PDFs for invoices and warehouse slips' },
+
+  'products.feat.12.title': { vi: 'Quản trị, Phân quyền & Đa ngôn ngữ', en: 'Admin, Permissions & Languages' },
+  'products.feat.12.desc': {
+    vi: 'Hỗ trợ nhiều công ty dùng chung nền tảng với dữ liệu tách biệt hoàn toàn. Phân quyền chi tiết cho từng nhân viên, ghi nhật ký thao tác và hỗ trợ song ngữ Việt – Anh.',
+    en: 'Supports multiple companies on one platform with fully isolated data. Set detailed staff permissions, track activity logs, and switch Vietnamese / English.'
+  },
+  'products.feat.12.l1': { vi: 'Quản lý gói dịch vụ, số tài khoản và bật/tắt tính năng theo công ty', en: 'Manage service plans, user limits, and enabled modules per company' },
+  'products.feat.12.l2': { vi: 'Phân quyền chi tiết từng chức năng, chia phòng ban và bảo vệ đăng nhập', en: 'Detailed per-feature permissions, departments, and login protection' },
+  'products.feat.12.l3': { vi: 'Ghi lại toàn bộ lịch sử thao tác của người dùng để dễ kiểm tra', en: 'Record a full history of user actions for easy review' },
+  'products.feat.12.l4': { vi: 'Giao diện song ngữ Việt – Anh và cập nhật dữ liệu tức thì giữa các máy', en: 'Vietnamese & English interface with instant live updates across devices' },
+
+  'products.showcase.label': { vi: 'GIAO DIỆN THỰC TẾ', en: 'ACTUAL INTERFACE' },
+  'products.showcase.title': { vi: 'Các Chức Năng Cốt Lõi', en: 'Core Features' },
+  'products.showcase.sub': {
+    vi: 'Trải nghiệm giao diện trực quan, hiện đại — được thiết kế tối ưu cho hiệu suất làm việc.',
+    en: 'Experience an intuitive, modern interface — optimized for work productivity.'
+  },
 
   'products.showcase.1.title': { vi: 'Dashboard Quản Lý Kho', en: 'Warehouse Dashboard' },
   'products.showcase.1.desc': { vi: 'Tổng quan toàn bộ hoạt động kho hàng trên một màn hình duy nhất. Theo dõi tổng vật tư, nhập kho, xuất kho và tổng giá trị tồn kho theo thời gian thực.', en: 'Overview of all warehouse activities on a single screen. Track total materials, imports, exports and value in real-time.' },
@@ -233,59 +325,126 @@ const TRANSLATIONS = {
   'products.showcase.2.l4': { vi: 'Cảnh báo sắp hết hàng & đã hết', en: 'Low & out of stock alerts' },
 
   'products.showcase.3.title': { vi: 'Thêm Vật Tư Mới', en: 'Add New Material' },
-  'products.showcase.3.desc': { vi: 'Giao diện nhập liệu thông minh, cho phép thêm mới vật tư nhanh chóng với tính năng tự động sinh mã SKU theo chuẩn, tải lên hình ảnh và quản lý đơn vị tính linh hoạt.', en: 'Smart data entry interface for quick material addition with auto SKU generation, image upload and flexible unit management.' },
-  'products.showcase.3.l1': { vi: 'Tự động tạo mã SKU', en: 'Auto generate SKU code' },
-  'products.showcase.3.l2': { vi: 'Quản lý đơn vị tính đa dạng', en: 'Diverse unit of measurement' },
-  'products.showcase.3.l3': { vi: 'Thiết lập mức tồn kho tối thiểu', en: 'Set minimum stock level' },
-  'products.showcase.3.l4': { vi: 'Upload hình ảnh vật tư trực quan', en: 'Upload visual material image' },
+  'products.showcase.3.desc': { vi: 'Form thêm vật tư trực quan với đầy đủ trường thông tin: tên, mã SKU, danh mục, nhà cung cấp, đơn giá, tồn kho tối thiểu/tối đa, đơn vị và vị trí kho.', en: 'Visual material form with full info fields: name, SKU, category, supplier, price, min/max stock, unit and storage location.' },
+  'products.showcase.3.l1': { vi: 'Tự động sinh mã SKU', en: 'Auto generate SKU code' },
+  'products.showcase.3.l2': { vi: 'Thiết lập cảnh báo tồn kho min/max', en: 'Set min/max stock alerts' },
+  'products.showcase.3.l3': { vi: 'Phân loại theo danh mục & nhà cung cấp', en: 'Categorize by category & supplier' },
+  'products.showcase.3.l4': { vi: 'Giao diện popup — thao tác nhanh gọn', en: 'Popup interface — quick operations' },
 
-    'products.showcase.4.desc': { vi: 'Phân loại và tổ chức hệ thống vật tư một cách khoa học. Dễ dàng theo dõi số lượng vật tư trong từng danh mục và tối ưu hóa việc tìm kiếm, thống kê kho hàng.', en: 'Classify and organize material system scientifically. Easily track material quantity per category and optimize search and stats.' },
-  'products.showcase.4.l1': { vi: 'Tạo mới và chỉnh sửa danh mục', en: 'Create and edit categories' },
-  'products.showcase.4.l2': { vi: 'Phân cấp danh mục cha/con', en: 'Parent/child category hierarchy' },
-  'products.showcase.4.l3': { vi: 'Theo dõi tổng số lượng vật tư', en: 'Track total materials' },
-  'products.showcase.4.l4': { vi: 'Tìm kiếm danh mục theo tên', en: 'Search categories by name' },
+  'products.showcase.4.title': { vi: 'Quản Lý Tồn Kho', en: 'Inventory Management' },
+  'products.showcase.4.desc': { vi: 'Theo dõi tồn kho chi tiết theo từng vật tư với trạng thái trực quan: bình thường, sắp hết, đã hết. Hiển thị tổng sản phẩm, tổng giá trị, số sắp hết hàng và hết hàng.', en: 'Track detailed inventory per material with visual statuses: normal, low, out of stock. View total products, value, low and out-of-stock items.' },
+  'products.showcase.4.l1': { vi: 'Trạng thái tồn kho bằng màu sắc trực quan', en: 'Visual color-coded stock statuses' },
+  'products.showcase.4.l2': { vi: 'Tổng giá trị tồn kho tự động tính', en: 'Auto-calculated total inventory value' },
+  'products.showcase.4.l3': { vi: 'Lọc nhanh theo trạng thái', en: 'Quick filter by status' },
+  'products.showcase.4.l4': { vi: 'Hiển thị min/max cho từng vật tư', en: 'Display min/max for each material' },
 
-  'products.up.1.title': { vi: 'Quản lý Khách hàng (CRM)', en: 'Customer Management (CRM)' },
-  'products.up.1.desc': { vi: 'Lưu trữ thông tin khách hàng, lịch sử mua hàng, công nợ. Hỗ trợ tìm kiếm khách hàng nhanh bằng tên, số điện thoại hoặc email. Thống kê khách hàng mới theo thời gian.', en: 'Store customer info, purchase history, debt. Quick search by name, phone or email. New customer stats over time.' },
+  'products.showcase.5.title': { vi: 'Quản Lý Nhập Kho', en: 'Import Management' },
+  'products.showcase.5.desc': { vi: 'Quản lý phiếu nhập kho chuyên nghiệp với đầy đủ thông tin: số phiếu, ngày nhập, nhà cung cấp, số mặt hàng, tổng giá trị và trạng thái xử lý.', en: 'Manage import receipts professionally with full info: receipt ID, date, supplier, items count, total value and processing status.' },
+  'products.showcase.5.l1': { vi: 'Thống kê tổng phiếu & giá trị nhập kho', en: 'Total receipts & import value stats' },
+  'products.showcase.5.l2': { vi: 'Trạng thái: đang chờ / đã hoàn thành', en: 'Status: pending / completed' },
+  'products.showcase.5.l3': { vi: 'Lọc theo ngày, trạng thái & nhà cung cấp', en: 'Filter by date, status & supplier' },
+  'products.showcase.5.l4': { vi: 'Xem chi tiết & duyệt phiếu nhập', en: 'View details & approve imports' },
+
+  'products.showcase.6.title': { vi: 'Tạo Phiếu Nhập Kho', en: 'Create Import Receipt' },
+  'products.showcase.6.desc': { vi: 'Form tạo phiếu nhập kho nhanh chóng với thông tin ngày nhập, nhà cung cấp, ghi chú. Thêm từng mặt hàng vào chi tiết phiếu nhập trước khi xác nhận.', en: 'Quick import receipt creation form with date, supplier, notes. Add individual items to receipt details before confirming.' },
+  'products.showcase.6.l1': { vi: 'Chọn nhà cung cấp từ danh sách', en: 'Select supplier from list' },
+  'products.showcase.6.l2': { vi: 'Thêm nhiều mặt hàng vào phiếu', en: 'Add multiple items to receipt' },
+  'products.showcase.6.l3': { vi: 'Ghi chú & mô tả phiếu nhập', en: 'Notes & import descriptions' },
+  'products.showcase.6.l4': { vi: 'Xác nhận tạo phiếu chỉ 1 click', en: '1-click receipt confirmation' },
+
+  'products.showcase.7.title': { vi: 'Quản Lý Xuất Kho', en: 'Export Management' },
+  'products.showcase.7.desc': { vi: 'Theo dõi toàn bộ phiếu xuất kho với thông tin phòng ban, người yêu cầu, số mặt hàng, tổng giá trị và trạng thái. Lọc theo ngày, trạng thái và tìm kiếm nhanh.', en: 'Track all export receipts with department info, requester, items count, total value and status. Filter by date, status and quick search.' },
+  'products.showcase.7.l1': { vi: 'Thống kê tổng phiếu & giá trị xuất kho', en: 'Total receipts & export value stats' },
+  'products.showcase.7.l2': { vi: 'Phân loại theo phòng ban & người yêu cầu', en: 'Categorize by department & requester' },
+  'products.showcase.7.l3': { vi: 'Trạng thái: đang chờ / đã hoàn thành', en: 'Status: pending / completed' },
+  'products.showcase.7.l4': { vi: 'Xem chi tiết & duyệt phiếu xuất', en: 'View details & approve exports' },
+
+  'products.showcase.8.title': { vi: 'Tạo Phiếu Xuất Kho', en: 'Create Export Receipt' },
+  'products.showcase.8.desc': { vi: 'Tạo phiếu xuất kho với đầy đủ thông tin: ngày xuất, phòng ban yêu cầu, người yêu cầu và danh sách hàng hóa cần xuất. Quy trình nhanh gọn, chính xác.', en: 'Create export receipts with full info: date, requesting dept, requester and requested items. Quick and accurate workflow.' },
+  'products.showcase.8.l1': { vi: 'Chọn phòng ban & người yêu cầu', en: 'Select department & requester' },
+  'products.showcase.8.l2': { vi: 'Thêm danh sách hàng xuất kho', en: 'Add export items list' },
+  'products.showcase.8.l3': { vi: 'Ghi chú mục đích xuất kho', en: 'Note export purpose' },
+  'products.showcase.8.l4': { vi: 'Tạo phiếu xuất tức thì', en: 'Instant export creation' },
+
+  'products.showcase.9.title': { vi: 'Quản Lý Vị Trí Kho', en: 'Location Management' },
+  'products.showcase.9.desc': { vi: 'Quản lý danh mục vị trí lưu trữ vật tư trong hệ thống kho. Theo dõi tổng vị trí, trạng thái hoạt động, số sản phẩm và vị trí trống.', en: 'Manage material storage locations in the warehouse. Track total locations, active status, product count and empty spots.' },
+  'products.showcase.9.l1': { vi: 'Thống kê tổng vị trí & trạng thái', en: 'Total locations & status stats' },
+  'products.showcase.9.l2': { vi: 'Gắn sản phẩm vào vị trí cụ thể', en: 'Assign products to specific locations' },
+  'products.showcase.9.l3': { vi: 'Quản lý mô tả & trạng thái vị trí', en: 'Manage location description & status' },
+  'products.showcase.9.l4': { vi: 'Thao tác nhanh: xem, sửa, xóa', en: 'Quick actions: view, edit, delete' },
+
+  'products.showcase.10.title': { vi: 'Thêm Vị Trí Kho', en: 'Add Storage Location' },
+  'products.showcase.10.desc': { vi: 'Thêm nhanh vị trí kho mới vào hệ thống với tên vị trí và mô tả chi tiết. Giao diện đơn giản, dễ sử dụng cho mọi nhân viên quản lý kho.', en: 'Quickly add new storage locations to the system with name and detailed description. Simple interface, easy for all staff.' },
+  'products.showcase.10.l1': { vi: 'Tạo vị trí kho chỉ trong vài giây', en: 'Create locations in seconds' },
+  'products.showcase.10.l2': { vi: 'Đặt tên mô tả rõ ràng (VD: Kho A1, Kệ S2)', en: 'Clear descriptive naming (e.g., A1, Rack S2)' },
+  'products.showcase.10.l3': { vi: 'Mô tả chi tiết vị trí lưu trữ', en: 'Detailed storage description' },
+  'products.showcase.10.l4': { vi: 'Popup form — không rời trang', en: 'Popup form — without leaving page' },
+
+  'products.showcase.11.title': { vi: 'Quản Lý Người Dùng', en: 'User Management' },
+  'products.showcase.11.desc': { vi: 'Quản lý toàn bộ tài khoản hệ thống với phân quyền chi tiết theo vai trò: Quản trị viên, Người dùng. Theo dõi trạng thái.', en: 'Manage all system accounts with detailed role-based access control: Admin, User. Track statuses.' },
+  'products.showcase.11.l1': { vi: 'Phân quyền theo vai trò (RBAC)', en: 'Role-Based Access Control (RBAC)' },
+  'products.showcase.11.l2': { vi: 'Quản lý trạng thái tài khoản', en: 'Account status management' },
+  'products.showcase.11.l3': { vi: 'Tạo, sửa, khóa tài khoản nhanh', en: 'Quick create, edit, block accounts' },
+
+  'products.showcase.12.title': { vi: 'Quản Lý Phòng Ban', en: 'Department Management' },
+  'products.showcase.12.desc': { vi: 'Quản lý danh sách phòng ban sử dụng trong hệ thống kho vật tư. Theo dõi tổng phòng ban, trạng thái hoạt động và hỗ trợ tạo mới nhanh chóng.', en: 'Manage departments using the inventory system. Track total departments, active status and support quick creation.' },
+  'products.showcase.12.l1': { vi: 'Thống kê phòng ban đang hoạt động', en: 'Active departments statistics' },
+  'products.showcase.12.l2': { vi: 'Mô tả chi tiết từng phòng ban', en: 'Detailed descriptions per department' },
+  'products.showcase.12.l3': { vi: 'Bật/tắt trạng thái hoạt động', en: 'Toggle active status' },
+  'products.showcase.12.l4': { vi: 'Thao tác nhanh: sửa, cảnh báo, xóa', en: 'Quick actions: edit, alert, delete' },
+
+  'products.showcase.13.title': { vi: 'Báo Cáo Tổng Hợp', en: 'General Reports' },
+  'products.showcase.13.desc': { vi: 'Xem và xuất báo cáo tất cả hoạt động kho: tổng giao dịch, phiếu nhập, phiếu xuất và tổng giá trị. Lọc theo khoảng thời gian, loại giao dịch và tìm kiếm nâng cao.', en: 'View and export reports of all warehouse activities: total transactions, imports, exports and values. Filter by date range, type and advanced search.' },
+  'products.showcase.13.l1': { vi: 'Lọc hôm nay / 7 ngày / tháng / quý / tất cả', en: 'Filter today / 7 days / month / quarter / all' },
+  'products.showcase.13.l2': { vi: 'Chi tiết: sản phẩm, số lượng, đơn giá, thành tiền', en: 'Details: product, qty, price, total' },
+  'products.showcase.13.l3': { vi: 'Xuất báo cáo ra Excel', en: 'Export reports to Excel' },
+  'products.showcase.13.l4': { vi: 'Truy vết nguồn gốc phiếu & người tạo', en: 'Trace receipt origin & creator' },
+
+  'products.showcase.14.title': { vi: 'Cài Đặt Hệ Thống', en: 'System Settings' },
+  'products.showcase.14.desc': { vi: 'Cấu hình ứng dụng và tùy chỉnh giao diện theo doanh nghiệp. Quản lý thông tin chung, kho hàng, giao diện, thông báo, dữ liệu, nhật ký và giới thiệu.', en: 'Configure app and customize interface for the business. Manage general info, warehouse, UI, notifications, data, logs and about.' },
+  'products.showcase.14.l1': { vi: 'Thông tin doanh nghiệp: tên, mã, địa chỉ', en: 'Business info: name, code, address' },
+  'products.showcase.14.l2': { vi: 'Tùy chỉnh giao diện & thông báo', en: 'Customize UI & notifications' },
+  'products.showcase.14.l3': { vi: 'Quản lý dữ liệu & nhật ký hệ thống', en: 'Manage data & system logs' },
+  'products.showcase.14.l4': { vi: 'Cấu hình nhiều tab — gọn gàng, rõ ràng', en: 'Multi-tab config — clean, clear' },
+
+  'products.showcase.btn_more': { vi: 'Xem thêm chức năng', en: 'View more features' },
+  'products.showcase.btn_less': { vi: 'Thu gọn nội dung', en: 'Show less' },
+
+  'products.up.0.title': { vi: 'Quản lý Đơn hàng', en: 'Order Management' },
+  'products.up.0.desc': { vi: 'Tạo và theo dõi đơn đặt hàng từ khách hàng. Quản lý trạng thái đơn từ tiếp nhận đến hoàn thành, thống kê số lượng đơn và doanh thu theo thời gian.', en: 'Create and track customer orders. Manage status from receipt to completion, order count and revenue stats over time.' },
+  'products.up.0.l1': { vi: 'Tạo đơn hàng với danh sách sản phẩm', en: 'Create orders with product list' },
+  'products.up.0.l2': { vi: 'Theo dõi trạng thái đơn hàng', en: 'Track order status' },
+  'products.up.0.l3': { vi: 'Thống kê doanh thu theo khoảng thời gian', en: 'Revenue stats by time period' },
+  'products.up.0.l4': { vi: 'Lọc đơn theo khách hàng & trạng thái', en: 'Filter by customer & status' },
+
+  'products.up.01.title': { vi: 'Quản lý Hóa đơn', en: 'Invoice Management' },
+  'products.up.01.desc': { vi: 'Xuất và quản lý hóa đơn bán hàng. Theo dõi trạng thái thanh toán, ghi nhận lịch sử thanh toán và cảnh báo hóa đơn quá hạn tự động.', en: 'Issue and manage sales invoices. Track payment status, record payment history and auto-alert overdue invoices.' },
+  'products.up.01.l1': { vi: 'Tạo & quản lý hóa đơn bán hàng', en: 'Create & manage sales invoices' },
+  'products.up.01.l2': { vi: 'Theo dõi trạng thái thanh toán', en: 'Track payment status' },
+  'products.up.01.l3': { vi: 'Ghi nhận lịch sử thanh toán', en: 'Record payment history' },
+  'products.up.01.l4': { vi: 'Cảnh báo hóa đơn quá hạn', en: 'Overdue invoice alerts' },
+
+  'products.up.1.title': { vi: 'Quản lý Khách hàng', en: 'Customer Management' },
+  'products.up.1.desc': { vi: 'Lưu trữ và quản lý toàn bộ thông tin khách hàng: tên, liên hệ, địa chỉ. Tìm kiếm nhanh theo tên, số điện thoại hoặc email. Thống kê khách hàng mới theo thời gian.', en: 'Store and manage full customer information: name, contacts, address. Quick search by name, phone or email. Track new customer statistics over time.' },
   'products.up.1.l1': { vi: 'Quản lý thông tin khách hàng đầy đủ', en: 'Comprehensive customer info' },
   'products.up.1.l2': { vi: 'Tìm kiếm nhanh theo tên, SĐT, email', en: 'Quick search by name, phone, email' },
   'products.up.1.l3': { vi: 'Thống kê khách hàng mới', en: 'New customer statistics' },
   'products.up.1.l4': { vi: 'Liên kết với đơn hàng & hóa đơn', en: 'Link with orders & invoices' },
 
-  'products.up.2.title': { vi: 'Quản lý Nhà cung cấp', en: 'Supplier Management' },
-  'products.up.2.desc': { vi: 'Lưu trữ thông tin nhà cung cấp phục vụ quy trình nhập kho. Quản lý danh sách NCC với tên, địa chỉ, liên hệ và tự động liên kết khi tạo phiếu nhập.', en: 'Store supplier info for import processes. Manage supplier list with name, address, contact and auto link to receipts.' },
-  'products.up.2.l1': { vi: 'Quản lý danh sách nhà cung cấp', en: 'Manage supplier list' },
-  'products.up.2.l2': { vi: 'Thông tin liên hệ & địa chỉ', en: 'Contact info & address' },
-  'products.up.2.l3': { vi: 'Liên kết tự động với phiếu nhập kho', en: 'Auto link to import receipts' },
-  'products.up.2.l4': { vi: 'Tra cứu nhanh nhà cung cấp', en: 'Quick supplier search' },
-
-  'products.hl.1.title': { vi: 'Đa nền tảng', en: 'Multi-platform' },
-  'products.hl.1.desc': { vi: 'Web, Mobile, Desktop — truy cập mọi lúc, mọi nơi trên mọi thiết bị.', en: 'Web, Mobile, Desktop — access anytime, anywhere on any device.' },
-  'products.hl.2.title': { vi: 'Bảo mật cao', en: 'High Security' },
-  'products.hl.2.desc': { vi: 'Phân quyền chi tiết, mã hóa dữ liệu, audit log và tuân thủ các chuẩn bảo mật quốc tế.', en: 'Detailed RBAC, data encryption, audit logs and international security compliance.' },
+  'products.hl.1.title': { vi: 'Web & Ứng dụng Windows', en: 'Web & Windows App' },
+  'products.hl.1.desc': {
+    vi: 'Sử dụng trực tiếp trên trình duyệt Web (máy tính, điện thoại) hoặc cài ứng dụng Windows — truy cập nhanh, thuận tiện mọi nơi.',
+    en: 'Use directly in a Web browser (computer, phone) or install the Windows Desktop app — fast and convenient access anywhere.'
+  },
+  'products.hl.2.title': { vi: 'Bảo mật chặt chẽ', en: 'Strong Security' },
+  'products.hl.2.desc': {
+    vi: 'Tách biệt dữ liệu từng công ty, phân quyền rõ ràng theo vai trò, mã hóa thông tin nhạy cảm và lưu nhật ký toàn bộ thao tác.',
+    en: 'Strict data separation per company, clear role-based permissions, encryption for sensitive keys, and full activity audit logs.'
+  },
   'products.hl.3.title': { vi: 'Tùy chỉnh linh hoạt', en: 'Highly Customizable' },
   'products.hl.3.desc': { vi: 'Kiến trúc modular cho phép mở rộng và tùy biến theo đặc thù nghiệp vụ riêng.', en: 'Modular architecture allows scaling and customization for specific business needs.' },
   'products.hl.4.title': { vi: 'Hỗ trợ dài hạn', en: 'Long-term Support' },
   'products.hl.4.desc': { vi: 'Đội ngũ hỗ trợ kỹ thuật chuyên nghiệp, cập nhật liên tục và đào tạo sử dụng toàn diện.', en: 'Professional tech support, continuous updates and comprehensive training.' },
-
-  'products.features.sub': {
-    vi: 'Bộ công cụ đầy đủ giúp quản lý mọi khía cạnh hoạt động kinh doanh.',
-    en: 'Complete toolkit for managing every aspect of business operations.'
-  },
-
-  'products.showcase.label': { vi: 'GIAO DIỆN THỰC TẾ', en: 'ACTUAL INTERFACE' },
-  'products.showcase.title': { vi: 'Các Chức Năng Cốt Lõi', en: 'Core Features' },
-  'products.showcase.sub': {
-    vi: 'Trải nghiệm giao diện trực quan, hiện đại — được thiết kế tối ưu cho hiệu suất làm việc.',
-    en: 'Experience an intuitive, modern interface — optimized for work productivity.'
-  },
-
-  'products.upcoming.label': { vi: 'SẮP RA MẮT', en: 'COMING SOON' },
-  'products.upcoming.title': { vi: 'Tính Năng Đang Phát Triển', en: 'Features In Development' },
-  'products.upcoming.sub': {
-    vi: 'Các module mới đang được xây dựng — mở rộng khả năng quản lý toàn diện cho doanh nghiệp của bạn.',
-    en: 'New modules under development — expanding comprehensive management capabilities for your business.'
-  },
 
   'products.highlights.label': { vi: 'ĐIỂM NỔI BẬT', en: 'HIGHLIGHTS' },
   'products.highlights.title': { vi: 'Tại Sao Chọn Chúng Tôi?', en: 'Why Choose Us?' },
@@ -299,6 +458,7 @@ const TRANSLATIONS = {
     vi: 'Liên hệ ngay để nhận tư vấn miễn phí và demo sản phẩm phù hợp với doanh nghiệp của bạn.',
     en: 'Contact us now for a free consultation and product demo tailored to your business.'
   },
+  'products.cta.btn.visit': { vi: 'Truy cập ForgeCore', en: 'Access ForgeCore' },
   'products.cta.btn.consult': { vi: 'Liên hệ tư vấn', en: 'Contact for Consultation' },
   'products.cta.btn.home': { vi: 'Về trang chủ', en: 'Back to Home' },
 
@@ -405,198 +565,7 @@ const TRANSLATIONS = {
   'guide.cta.btn.register': { vi: 'Đăng ký ngay', en: 'Register Now' },
   'guide.cta.btn.products': { vi: 'Xem sản phẩm', en: 'View Products' },
   'guide.cta.btn.home': { vi: 'Về trang chủ', en: 'Back to Home' },
-  'products.showcase.3.desc': { vi: 'Form thêm vật tư trực quan với đầy đủ trường thông tin: tên, mã SKU, danh mục, nhà cung cấp, đơn giá, tồn kho tối thiểu/tối đa, đơn vị và vị trí kho.', en: 'Visual material form with full info fields: name, SKU, category, supplier, price, min/max stock, unit and storage location.' },
-  'products.showcase.3.l1': { vi: 'Tự động sinh mã SKU', en: 'Auto generate SKU code' },
-  'products.showcase.3.l2': { vi: 'Thiết lập cảnh báo tồn kho min/max', en: 'Set min/max stock alerts' },
-  'products.showcase.3.l3': { vi: 'Phân loại theo danh mục & nhà cung cấp', en: 'Categorize by category & supplier' },
-  'products.showcase.3.l4': { vi: 'Giao diện popup — thao tác nhanh gọn', en: 'Popup interface — quick operations' },
 
-  'products.showcase.4.title': { vi: 'Quản Lý Tồn Kho', en: 'Inventory Management' },
-  'products.showcase.4.desc': { vi: 'Theo dõi tồn kho chi tiết theo từng vật tư với trạng thái trực quan: bình thường, sắp hết, đã hết. Hiển thị tổng sản phẩm, tổng giá trị, số sắp hết hàng và hết hàng.', en: 'Track detailed inventory per material with visual statuses: normal, low, out of stock. View total products, value, low and out-of-stock items.' },
-  'products.showcase.4.l1': { vi: 'Trạng thái tồn kho bằng màu sắc trực quan', en: 'Visual color-coded stock statuses' },
-  'products.showcase.4.l2': { vi: 'Tổng giá trị tồn kho tự động tính', en: 'Auto-calculated total inventory value' },
-  'products.showcase.4.l3': { vi: 'Lọc nhanh theo trạng thái', en: 'Quick filter by status' },
-  'products.showcase.4.l4': { vi: 'Hiển thị min/max cho từng vật tư', en: 'Display min/max for each material' },
-
-  'products.showcase.5.title': { vi: 'Quản Lý Nhập Kho', en: 'Import Management' },
-  'products.showcase.5.desc': { vi: 'Quản lý phiếu nhập kho chuyên nghiệp với đầy đủ thông tin: số phiếu, ngày nhập, nhà cung cấp, số mặt hàng, tổng giá trị và trạng thái xử lý.', en: 'Manage import receipts professionally with full info: receipt ID, date, supplier, items count, total value and processing status.' },
-  'products.showcase.5.l1': { vi: 'Thống kê tổng phiếu & giá trị nhập kho', en: 'Total receipts & import value stats' },
-  'products.showcase.5.l2': { vi: 'Trạng thái: đang chờ / đã hoàn thành', en: 'Status: pending / completed' },
-  'products.showcase.5.l3': { vi: 'Lọc theo ngày, trạng thái & nhà cung cấp', en: 'Filter by date, status & supplier' },
-  'products.showcase.5.l4': { vi: 'Xem chi tiết & duyệt phiếu nhập', en: 'View details & approve imports' },
-
-  'products.showcase.6.title': { vi: 'Tạo Phiếu Nhập Kho', en: 'Create Import Receipt' },
-  'products.showcase.6.desc': { vi: 'Form tạo phiếu nhập kho nhanh chóng với thông tin ngày nhập, nhà cung cấp, ghi chú. Thêm từng mặt hàng vào chi tiết phiếu nhập trước khi xác nhận.', en: 'Quick import receipt creation form with date, supplier, notes. Add individual items to receipt details before confirming.' },
-  'products.showcase.6.l1': { vi: 'Chọn nhà cung cấp từ danh sách', en: 'Select supplier from list' },
-  'products.showcase.6.l2': { vi: 'Thêm nhiều mặt hàng vào phiếu', en: 'Add multiple items to receipt' },
-  'products.showcase.6.l3': { vi: 'Ghi chú & mô tả phiếu nhập', en: 'Notes & import descriptions' },
-  'products.showcase.6.l4': { vi: 'Xác nhận tạo phiếu chỉ 1 click', en: '1-click receipt confirmation' },
-
-  'products.showcase.7.title': { vi: 'Quản Lý Xuất Kho', en: 'Export Management' },
-  'products.showcase.7.desc': { vi: 'Theo dõi toàn bộ phiếu xuất kho với thông tin phòng ban, người yêu cầu, số mặt hàng, tổng giá trị và trạng thái. Lọc theo ngày, trạng thái và tìm kiếm nhanh.', en: 'Track all export receipts with department info, requester, items count, total value and status. Filter by date, status and quick search.' },
-  'products.showcase.7.l1': { vi: 'Thống kê tổng phiếu & giá trị xuất kho', en: 'Total receipts & export value stats' },
-  'products.showcase.7.l2': { vi: 'Phân loại theo phòng ban & người yêu cầu', en: 'Categorize by department & requester' },
-  'products.showcase.7.l3': { vi: 'Trạng thái: đang chờ / đã hoàn thành', en: 'Status: pending / completed' },
-  'products.showcase.7.l4': { vi: 'Xem chi tiết & duyệt phiếu xuất', en: 'View details & approve exports' },
-
-  'products.showcase.8.title': { vi: 'Tạo Phiếu Xuất Kho', en: 'Create Export Receipt' },
-  'products.showcase.8.desc': { vi: 'Tạo phiếu xuất kho với đầy đủ thông tin: ngày xuất, phòng ban yêu cầu, người yêu cầu và danh sách hàng hóa cần xuất. Quy trình nhanh gọn, chính xác.', en: 'Create export receipts with full info: date, requesting dept, requester and requested items. Quick and accurate workflow.' },
-  'products.showcase.8.l1': { vi: 'Chọn phòng ban & người yêu cầu', en: 'Select department & requester' },
-  'products.showcase.8.l2': { vi: 'Thêm danh sách hàng xuất kho', en: 'Add export items list' },
-  'products.showcase.8.l3': { vi: 'Ghi chú mục đích xuất kho', en: 'Note export purpose' },
-  'products.showcase.8.l4': { vi: 'Tạo phiếu xuất tức thì', en: 'Instant export creation' },
-
-  'products.showcase.9.title': { vi: 'Quản Lý Vị Trí Kho', en: 'Location Management' },
-  'products.showcase.9.desc': { vi: 'Quản lý danh mục vị trí lưu trữ vật tư trong hệ thống kho. Theo dõi tổng vị trí, trạng thái hoạt động, số sản phẩm và vị trí trống.', en: 'Manage material storage locations in the warehouse. Track total locations, active status, product count and empty spots.' },
-  'products.showcase.9.l1': { vi: 'Thống kê tổng vị trí & trạng thái', en: 'Total locations & status stats' },
-  'products.showcase.9.l2': { vi: 'Gắn sản phẩm vào vị trí cụ thể', en: 'Assign products to specific locations' },
-  'products.showcase.9.l3': { vi: 'Quản lý mô tả & trạng thái vị trí', en: 'Manage location description & status' },
-  'products.showcase.9.l4': { vi: 'Thao tác nhanh: xem, sửa, xóa', en: 'Quick actions: view, edit, delete' },
-
-  'products.showcase.10.title': { vi: 'Thêm Vị Trí Kho', en: 'Add Storage Location' },
-  'products.showcase.10.desc': { vi: 'Thêm nhanh vị trí kho mới vào hệ thống với tên vị trí và mô tả chi tiết. Giao diện đơn giản, dễ sử dụng cho mọi nhân viên quản lý kho.', en: 'Quickly add new storage locations to the system with name and detailed description. Simple interface, easy for all staff.' },
-  'products.showcase.10.l1': { vi: 'Tạo vị trí kho chỉ trong vài giây', en: 'Create locations in seconds' },
-  'products.showcase.10.l2': { vi: 'Đặt tên mô tả rõ ràng (VD: Kho A1, Kệ S2)', en: 'Clear descriptive naming (e.g., A1, Rack S2)' },
-  'products.showcase.10.l3': { vi: 'Mô tả chi tiết vị trí lưu trữ', en: 'Detailed storage description' },
-  'products.showcase.10.l4': { vi: 'Popup form — không rời trang', en: 'Popup form — without leaving page' },
-
-  'products.showcase.11.title': { vi: 'Quản Lý Người Dùng', en: 'User Management' },
-  'products.showcase.11.desc': { vi: 'Quản lý toàn bộ tài khoản hệ thống với phân quyền chi tiết theo vai trò: Quản trị viên, Người dùng. Theo dõi trạng thái.', en: 'Manage all system accounts with detailed role-based access control: Admin, User. Track statuses.' },
-  'products.showcase.11.l1': { vi: 'Phân quyền theo vai trò (RBAC)', en: 'Role-Based Access Control (RBAC)' },
-  'products.showcase.11.l2': { vi: 'Quản lý trạng thái tài khoản', en: 'Account status management' },
-  'products.showcase.11.l3': { vi: 'Tạo, sửa, khóa tài khoản nhanh', en: 'Quick create, edit, block accounts' },
-
-  'products.showcase.12.title': { vi: 'Quản Lý Phòng Ban', en: 'Department Management' },
-  'products.showcase.12.desc': { vi: 'Quản lý danh sách phòng ban sử dụng trong hệ thống kho vật tư. Theo dõi tổng phòng ban, trạng thái hoạt động và hỗ trợ tạo mới nhanh chóng.', en: 'Manage departments using the inventory system. Track total departments, active status and support quick creation.' },
-  'products.showcase.12.l1': { vi: 'Thống kê phòng ban đang hoạt động', en: 'Active departments statistics' },
-  'products.showcase.12.l2': { vi: 'Mô tả chi tiết từng phòng ban', en: 'Detailed descriptions per department' },
-  'products.showcase.12.l3': { vi: 'Bật/tắt trạng thái hoạt động', en: 'Toggle active status' },
-  'products.showcase.12.l4': { vi: 'Thao tác nhanh: sửa, cảnh báo, xóa', en: 'Quick actions: edit, alert, delete' },
-
-  'products.showcase.13.title': { vi: 'Báo Cáo Tổng Hợp', en: 'General Reports' },
-  'products.showcase.13.desc': { vi: 'Xem và xuất báo cáo tất cả hoạt động kho: tổng giao dịch, phiếu nhập, phiếu xuất và tổng giá trị. Lọc theo khoảng thời gian, loại giao dịch và tìm kiếm nâng cao.', en: 'View and export reports of all warehouse activities: total transactions, imports, exports and values. Filter by date range, type and advanced search.' },
-  'products.showcase.13.l1': { vi: 'Lọc hôm nay / 7 ngày / tháng / quý / tất cả', en: 'Filter today / 7 days / month / quarter / all' },
-  'products.showcase.13.l2': { vi: 'Chi tiết: sản phẩm, số lượng, đơn giá, thành tiền', en: 'Details: product, qty, price, total' },
-  'products.showcase.13.l3': { vi: 'Xuất báo cáo ra Excel', en: 'Export reports to Excel' },
-  'products.showcase.13.l4': { vi: 'Truy vết nguồn gốc phiếu & người tạo', en: 'Trace receipt origin & creator' },
-
-  'products.showcase.14.title': { vi: 'Cài Đặt Hệ Thống', en: 'System Settings' },
-  'products.showcase.14.desc': { vi: 'Cấu hình ứng dụng và tùy chỉnh giao diện theo doanh nghiệp. Quản lý thông tin chung, kho hàng, giao diện, thông báo, dữ liệu, nhật ký và giới thiệu.', en: 'Configure app and customize interface for the business. Manage general info, warehouse, UI, notifications, data, logs and about.' },
-  'products.showcase.14.l1': { vi: 'Thông tin doanh nghiệp: tên, mã, địa chỉ', en: 'Business info: name, code, address' },
-  'products.showcase.14.l2': { vi: 'Tùy chỉnh giao diện & thông báo', en: 'Customize UI & notifications' },
-  'products.showcase.14.l3': { vi: 'Quản lý dữ liệu & nhật ký hệ thống', en: 'Manage data & system logs' },
-  'products.showcase.14.l4': { vi: 'Cấu hình nhiều tab — gọn gàng, rõ ràng', en: 'Multi-tab config — clean, clear' },
-    'products.showcase.btn_more': { vi: 'Xem thêm chức năng', en: 'View more features' },
-  'products.showcase.btn_less': { vi: 'Thu gọn nội dung', en: 'Show less' },
-'products.showcase.btn_more': { vi: 'Xem thêm chức năng', en: 'View more features' },
-  'products.showcase.btn_less': { vi: 'Thu gọn nội dung', en: 'Show less' },
-
-  'products.up.0.title': { vi: 'Quản lý Đơn hàng', en: 'Order Management' },
-  'products.up.0.desc': { vi: 'Tạo và theo dõi đơn đặt hàng từ khách hàng. Quản lý trạng thái đơn từ tiếp nhận đến hoàn thành, thống kê số lượng đơn và doanh thu theo thời gian.', en: 'Create and track customer orders. Manage status from receipt to completion, order count and revenue stats over time.' },
-  'products.up.0.l1': { vi: 'Tạo đơn hàng với danh sách sản phẩm', en: 'Create orders with product list' },
-  'products.up.0.l2': { vi: 'Theo dõi trạng thái đơn hàng', en: 'Track order status' },
-  'products.up.0.l3': { vi: 'Thống kê doanh thu theo khoảng thời gian', en: 'Revenue stats by time period' },
-  'products.up.0.l4': { vi: 'Lọc đơn theo khách hàng & trạng thái', en: 'Filter by customer & status' },
-
-  'products.showcase.3.desc': { vi: 'Form thêm vật tư trực quan với đầy đủ trường thông tin: tên, mã SKU, danh mục, nhà cung cấp, đơn giá, tồn kho tối thiểu/tối đa, đơn vị và vị trí kho.', en: 'Visual material form with full info fields: name, SKU, category, supplier, price, min/max stock, unit and storage location.' },
-  'products.showcase.3.l1': { vi: 'Tự động sinh mã SKU', en: 'Auto generate SKU code' },
-  'products.showcase.3.l2': { vi: 'Thiết lập cảnh báo tồn kho min/max', en: 'Set min/max stock alerts' },
-  'products.showcase.3.l3': { vi: 'Phân loại theo danh mục & nhà cung cấp', en: 'Categorize by category & supplier' },
-  'products.showcase.3.l4': { vi: 'Giao diện popup — thao tác nhanh gọn', en: 'Popup interface — quick operations' },
-
-  'products.showcase.4.title': { vi: 'Quản Lý Tồn Kho', en: 'Inventory Management' },
-  'products.showcase.4.desc': { vi: 'Theo dõi tồn kho chi tiết theo từng vật tư với trạng thái trực quan: bình thường, sắp hết, đã hết. Hiển thị tổng sản phẩm, tổng giá trị, số sắp hết hàng và hết hàng.', en: 'Track detailed inventory per material with visual statuses: normal, low, out of stock. View total products, value, low and out-of-stock items.' },
-  'products.showcase.4.l1': { vi: 'Trạng thái tồn kho bằng màu sắc trực quan', en: 'Visual color-coded stock statuses' },
-  'products.showcase.4.l2': { vi: 'Tổng giá trị tồn kho tự động tính', en: 'Auto-calculated total inventory value' },
-  'products.showcase.4.l3': { vi: 'Lọc nhanh theo trạng thái', en: 'Quick filter by status' },
-  'products.showcase.4.l4': { vi: 'Hiển thị min/max cho từng vật tư', en: 'Display min/max for each material' },
-
-  'products.showcase.5.title': { vi: 'Quản Lý Nhập Kho', en: 'Import Management' },
-  'products.showcase.5.desc': { vi: 'Quản lý phiếu nhập kho chuyên nghiệp với đầy đủ thông tin: số phiếu, ngày nhập, nhà cung cấp, số mặt hàng, tổng giá trị và trạng thái xử lý.', en: 'Manage import receipts professionally with full info: receipt ID, date, supplier, items count, total value and processing status.' },
-  'products.showcase.5.l1': { vi: 'Thống kê tổng phiếu & giá trị nhập kho', en: 'Total receipts & import value stats' },
-  'products.showcase.5.l2': { vi: 'Trạng thái: đang chờ / đã hoàn thành', en: 'Status: pending / completed' },
-  'products.showcase.5.l3': { vi: 'Lọc theo ngày, trạng thái & nhà cung cấp', en: 'Filter by date, status & supplier' },
-  'products.showcase.5.l4': { vi: 'Xem chi tiết & duyệt phiếu nhập', en: 'View details & approve imports' },
-
-  'products.showcase.6.title': { vi: 'Tạo Phiếu Nhập Kho', en: 'Create Import Receipt' },
-  'products.showcase.6.desc': { vi: 'Form tạo phiếu nhập kho nhanh chóng với thông tin ngày nhập, nhà cung cấp, ghi chú. Thêm từng mặt hàng vào chi tiết phiếu nhập trước khi xác nhận.', en: 'Quick import receipt creation form with date, supplier, notes. Add individual items to receipt details before confirming.' },
-  'products.showcase.6.l1': { vi: 'Chọn nhà cung cấp từ danh sách', en: 'Select supplier from list' },
-  'products.showcase.6.l2': { vi: 'Thêm nhiều mặt hàng vào phiếu', en: 'Add multiple items to receipt' },
-  'products.showcase.6.l3': { vi: 'Ghi chú & mô tả phiếu nhập', en: 'Notes & import descriptions' },
-  'products.showcase.6.l4': { vi: 'Xác nhận tạo phiếu chỉ 1 click', en: '1-click receipt confirmation' },
-
-  'products.showcase.7.title': { vi: 'Quản Lý Xuất Kho', en: 'Export Management' },
-  'products.showcase.7.desc': { vi: 'Theo dõi toàn bộ phiếu xuất kho với thông tin phòng ban, người yêu cầu, số mặt hàng, tổng giá trị và trạng thái. Lọc theo ngày, trạng thái và tìm kiếm nhanh.', en: 'Track all export receipts with department info, requester, items count, total value and status. Filter by date, status and quick search.' },
-  'products.showcase.7.l1': { vi: 'Thống kê tổng phiếu & giá trị xuất kho', en: 'Total receipts & export value stats' },
-  'products.showcase.7.l2': { vi: 'Phân loại theo phòng ban & người yêu cầu', en: 'Categorize by department & requester' },
-  'products.showcase.7.l3': { vi: 'Trạng thái: đang chờ / đã hoàn thành', en: 'Status: pending / completed' },
-  'products.showcase.7.l4': { vi: 'Xem chi tiết & duyệt phiếu xuất', en: 'View details & approve exports' },
-
-  'products.showcase.8.title': { vi: 'Tạo Phiếu Xuất Kho', en: 'Create Export Receipt' },
-  'products.showcase.8.desc': { vi: 'Tạo phiếu xuất kho với đầy đủ thông tin: ngày xuất, phòng ban yêu cầu, người yêu cầu và danh sách hàng hóa cần xuất. Quy trình nhanh gọn, chính xác.', en: 'Create export receipts with full info: date, requesting dept, requester and requested items. Quick and accurate workflow.' },
-  'products.showcase.8.l1': { vi: 'Chọn phòng ban & người yêu cầu', en: 'Select department & requester' },
-  'products.showcase.8.l2': { vi: 'Thêm danh sách hàng xuất kho', en: 'Add export items list' },
-  'products.showcase.8.l3': { vi: 'Ghi chú mục đích xuất kho', en: 'Note export purpose' },
-  'products.showcase.8.l4': { vi: 'Tạo phiếu xuất tức thì', en: 'Instant export creation' },
-
-  'products.showcase.9.title': { vi: 'Quản Lý Vị Trí Kho', en: 'Location Management' },
-  'products.showcase.9.desc': { vi: 'Quản lý danh mục vị trí lưu trữ vật tư trong hệ thống kho. Theo dõi tổng vị trí, trạng thái hoạt động, số sản phẩm và vị trí trống.', en: 'Manage material storage locations in the warehouse. Track total locations, active status, product count and empty spots.' },
-  'products.showcase.9.l1': { vi: 'Thống kê tổng vị trí & trạng thái', en: 'Total locations & status stats' },
-  'products.showcase.9.l2': { vi: 'Gắn sản phẩm vào vị trí cụ thể', en: 'Assign products to specific locations' },
-  'products.showcase.9.l3': { vi: 'Quản lý mô tả & trạng thái vị trí', en: 'Manage location description & status' },
-  'products.showcase.9.l4': { vi: 'Thao tác nhanh: xem, sửa, xóa', en: 'Quick actions: view, edit, delete' },
-
-  'products.showcase.10.title': { vi: 'Thêm Vị Trí Kho', en: 'Add Storage Location' },
-  'products.showcase.10.desc': { vi: 'Thêm nhanh vị trí kho mới vào hệ thống với tên vị trí và mô tả chi tiết. Giao diện đơn giản, dễ sử dụng cho mọi nhân viên quản lý kho.', en: 'Quickly add new storage locations to the system with name and detailed description. Simple interface, easy for all staff.' },
-  'products.showcase.10.l1': { vi: 'Tạo vị trí kho chỉ trong vài giây', en: 'Create locations in seconds' },
-  'products.showcase.10.l2': { vi: 'Đặt tên mô tả rõ ràng (VD: Kho A1, Kệ S2)', en: 'Clear descriptive naming (e.g., A1, Rack S2)' },
-  'products.showcase.10.l3': { vi: 'Mô tả chi tiết vị trí lưu trữ', en: 'Detailed storage description' },
-  'products.showcase.10.l4': { vi: 'Popup form — không rời trang', en: 'Popup form — without leaving page' },
-
-  'products.showcase.11.title': { vi: 'Quản Lý Người Dùng', en: 'User Management' },
-  'products.showcase.11.desc': { vi: 'Quản lý toàn bộ tài khoản hệ thống với phân quyền chi tiết theo vai trò: Quản trị viên, Người dùng. Theo dõi trạng thái.', en: 'Manage all system accounts with detailed role-based access control: Admin, User. Track statuses.' },
-  'products.showcase.11.l1': { vi: 'Phân quyền theo vai trò (RBAC)', en: 'Role-Based Access Control (RBAC)' },
-  'products.showcase.11.l2': { vi: 'Quản lý trạng thái tài khoản', en: 'Account status management' },
-  'products.showcase.11.l3': { vi: 'Tạo, sửa, khóa tài khoản nhanh', en: 'Quick create, edit, block accounts' },
-
-  'products.showcase.12.title': { vi: 'Quản Lý Phòng Ban', en: 'Department Management' },
-  'products.showcase.12.desc': { vi: 'Quản lý danh sách phòng ban sử dụng trong hệ thống kho vật tư. Theo dõi tổng phòng ban, trạng thái hoạt động và hỗ trợ tạo mới nhanh chóng.', en: 'Manage departments using the inventory system. Track total departments, active status and support quick creation.' },
-  'products.showcase.12.l1': { vi: 'Thống kê phòng ban đang hoạt động', en: 'Active departments statistics' },
-  'products.showcase.12.l2': { vi: 'Mô tả chi tiết từng phòng ban', en: 'Detailed descriptions per department' },
-  'products.showcase.12.l3': { vi: 'Bật/tắt trạng thái hoạt động', en: 'Toggle active status' },
-  'products.showcase.12.l4': { vi: 'Thao tác nhanh: sửa, cảnh báo, xóa', en: 'Quick actions: edit, alert, delete' },
-
-  'products.showcase.13.title': { vi: 'Báo Cáo Tổng Hợp', en: 'General Reports' },
-  'products.showcase.13.desc': { vi: 'Xem và xuất báo cáo tất cả hoạt động kho: tổng giao dịch, phiếu nhập, phiếu xuất và tổng giá trị. Lọc theo khoảng thời gian, loại giao dịch và tìm kiếm nâng cao.', en: 'View and export reports of all warehouse activities: total transactions, imports, exports and values. Filter by date range, type and advanced search.' },
-  'products.showcase.13.l1': { vi: 'Lọc hôm nay / 7 ngày / tháng / quý / tất cả', en: 'Filter today / 7 days / month / quarter / all' },
-  'products.showcase.13.l2': { vi: 'Chi tiết: sản phẩm, số lượng, đơn giá, thành tiền', en: 'Details: product, qty, price, total' },
-  'products.showcase.13.l3': { vi: 'Xuất báo cáo ra Excel', en: 'Export reports to Excel' },
-  'products.showcase.13.l4': { vi: 'Truy vết nguồn gốc phiếu & người tạo', en: 'Trace receipt origin & creator' },
-
-  'products.showcase.14.title': { vi: 'Cài Đặt Hệ Thống', en: 'System Settings' },
-  'products.showcase.14.desc': { vi: 'Cấu hình ứng dụng và tùy chỉnh giao diện theo doanh nghiệp. Quản lý thông tin chung, kho hàng, giao diện, thông báo, dữ liệu, nhật ký và giới thiệu.', en: 'Configure app and customize interface for the business. Manage general info, warehouse, UI, notifications, data, logs and about.' },
-  'products.showcase.14.l1': { vi: 'Thông tin doanh nghiệp: tên, mã, địa chỉ', en: 'Business info: name, code, address' },
-  'products.showcase.14.l2': { vi: 'Tùy chỉnh giao diện & thông báo', en: 'Customize UI & notifications' },
-  'products.showcase.14.l3': { vi: 'Quản lý dữ liệu & nhật ký hệ thống', en: 'Manage data & system logs' },
-  'products.showcase.14.l4': { vi: 'Cấu hình nhiều tab — gọn gàng, rõ ràng', en: 'Multi-tab config — clean, clear' },
-
-  'products.up.0.title': { vi: 'Quản lý Đơn hàng', en: 'Order Management' },
-  'products.up.0.desc': { vi: 'Tạo và theo dõi đơn đặt hàng từ khách hàng. Quản lý trạng thái đơn từ tiếp nhận đến hoàn thành, thống kê số lượng đơn và doanh thu theo thời gian.', en: 'Create and track customer orders. Manage status from receipt to completion, order count and revenue stats over time.' },
-  'products.up.0.l1': { vi: 'Tạo đơn hàng với danh sách sản phẩm', en: 'Create orders with product list' },
-  'products.up.0.l2': { vi: 'Theo dõi trạng thái đơn hàng', en: 'Track order status' },
-  'products.up.0.l3': { vi: 'Thống kê doanh thu theo khoảng thời gian', en: 'Revenue stats by time period' },
-  'products.up.0.l4': { vi: 'Lọc đơn theo khách hàng & trạng thái', en: 'Filter by customer & status' },
-
-  'products.up.01.title': { vi: 'Quản lý Hóa đơn', en: 'Invoice Management' },
-  'products.up.01.desc': { vi: 'Xuất và quản lý hóa đơn bán hàng. Theo dõi trạng thái thanh toán, ghi nhận lịch sử thanh toán và cảnh báo hóa đơn quá hạn tự động.', en: 'Issue and manage sales invoices. Track payment status, record payment history and auto-alert overdue invoices.' },
-  'products.up.01.l1': { vi: 'Tạo & quản lý hóa đơn bán hàng', en: 'Create & manage sales invoices' },
-  'products.up.01.l2': { vi: 'Theo dõi trạng thái thanh toán', en: 'Track payment status' },
-  'products.up.01.l3': { vi: 'Ghi nhận lịch sử thanh toán', en: 'Record payment history' },
-  'products.up.01.l4': { vi: 'Cảnh báo hóa đơn quá hạn', en: 'Overdue invoice alerts' },
-
-  'products.cta.desc': { vi: 'Liên hệ ngay để nhận tư vấn miễn phí và demo sản phẩm phù hợp với doanh nghiệp của bạn.', en: 'Contact us now for a free consultation and product demo tailored to your business.' },
-  'products.cta.btn.visit': { vi: 'Truy cập ForgeCore', en: 'Access ForgeCore' },
-  
   'guide.compare.r1.th': { vi: 'Nhập liệu', en: 'Data Entry' },
   'guide.compare.r1.old': { vi: 'Ghi tay, nhập thủ công vào sổ sách hoặc Excel — dễ sai sót, mất thời gian', en: 'Manual writing or Excel input — error-prone, time-consuming' },
   'guide.compare.r1.new': { vi: 'Nhập một lần trên hệ thống — dữ liệu tự động đồng bộ mọi nơi', en: 'Single input on system — data syncs everywhere automatically' },
@@ -635,7 +604,7 @@ const TRANSLATIONS = {
 ,
 
   // About Page
-  'about.title': { vi: 'Khám phá <span class="accent">ForgeCore</span>', en: 'Discover <span class="accent">ForgeCore</span>' },
+  'products.about.title': { vi: 'Khám phá <span class="accent">ForgeCore</span>', en: 'Discover <span class="accent">ForgeCore</span>' },
   'about.sub': { vi: 'Hệ thống quản lý kho hàng và bán hàng toàn diện, giúp doanh nghiệp tối ưu quy trình và nắm bắt mọi thông tin chỉ trên một nền tảng duy nhất.', en: 'Comprehensive warehouse and sales management system, helping businesses optimize processes and capture all information on a single platform.' },
   'about.p1': { vi: 'Trong bối cảnh kinh doanh hiện đại, việc quản lý doanh nghiệp không chỉ dừng lại ở những con số khô khan. Tại <strong>HeavenForge Tech</strong>, chúng tôi hiểu rằng mỗi quyết định của bạn đều cần một nền tảng dữ liệu vững chắc, trực quan và an toàn. Đó là lý do <strong>ForgeCore</strong> ra đời — không chỉ là một phần mềm, mà là một người trợ lý đắc lực đồng hành cùng sự phát triển của bạn.', en: 'In the modern business context, enterprise management is more than just dry numbers. At <strong>HeavenForge Tech</strong>, we understand that every decision needs a solid, visual, and secure data foundation. That is why <strong>ForgeCore</strong> was born — not just software, but a powerful assistant accompanying your growth.' },
   'about.toc': { vi: 'Mục lục', en: 'Table of Contents' },
@@ -663,7 +632,7 @@ const TRANSLATIONS = {
   'usage.toc': { vi: 'Mục lục', en: 'Table of Contents' },
   'usage.toc.1': { vi: '1. Khởi tạo & Thiết lập', en: '1. Initialization & Setup' },
   'usage.toc.2': { vi: '2. Thêm mới vật tư', en: '2. Add New Materials' },
-  'usage.toc.3': { vi: '3. Quản lý kho & Vận chuyển', en: '3. Inventory & Transport' },
+  'usage.toc.3': { vi: '3. Quản lý kho', en: '3. Inventory Management' },
   'usage.toc.4': { vi: '4. Báo cáo phân tích', en: '4. Analytical Reports' },
   'usage.h2.1': { vi: '1. Khởi tạo tài khoản và thiết lập thông tin', en: '1. Account Initialization and Information Setup' },
   'usage.p2.1a': { vi: 'Ngay sau khi nhận được tài khoản từ hệ thống, bước đầu tiên và bắt buộc là bạn cần <strong>đổi mật khẩu lần đầu</strong> để đảm bảo an toàn tuyệt đối cho dữ liệu doanh nghiệp.', en: 'Right after receiving your account from the system, the first mandatory step is to <strong>change your password</strong> to ensure absolute safety for business data.' },
@@ -682,12 +651,57 @@ const TRANSLATIONS = {
 // ===== i18n Engine =====
 const I18N_KEY = 'hft-lang';
 
+const ROUTE_PAIRS = [
+  { vi: '/', en: '/en/' },
+  { vi: '/products/', en: '/en/products/' },
+  { vi: '/products/about/', en: '/en/products/about/' },
+  { vi: '/products/usage/', en: '/en/products/usage/' },
+  { vi: '/guide/', en: '/en/guide/' },
+  { vi: '/contact/', en: '/en/contact/' }
+];
+
+function normalizeRoutePath(pathname) {
+  let p = (pathname || '/').replace(/\/index\.html$/i, '/');
+  if (!p.endsWith('/')) p += '/';
+  return p;
+}
+
+function getPageNativeLang() {
+  if (typeof window !== 'undefined' && window.location && /^\/en(\/|$)/i.test(window.location.pathname || '')) {
+    return 'en';
+  }
+  if (typeof document !== 'undefined' && document.documentElement && document.documentElement.lang === 'en') {
+    return 'en';
+  }
+  return 'vi';
+}
+
 function getLang() {
-  return localStorage.getItem(I18N_KEY) || 'vi';
+  if (typeof window !== 'undefined' && window.location) {
+    if (window.location.protocol !== 'file:') {
+      return getPageNativeLang();
+    }
+  }
+  return localStorage.getItem(I18N_KEY) || getPageNativeLang();
 }
 
 function setLang(lang) {
   localStorage.setItem(I18N_KEY, lang);
+
+  if (typeof window !== 'undefined' && window.location && window.location.protocol !== 'file:') {
+    const currentPath = normalizeRoutePath(window.location.pathname);
+    const pair = ROUTE_PAIRS.find(function (r) {
+      return r.vi === currentPath || r.en === currentPath;
+    });
+    if (pair) {
+      const targetPath = lang === 'en' ? pair.en : pair.vi;
+      if (targetPath !== currentPath) {
+        window.location.href = targetPath + (window.location.hash || '');
+        return;
+      }
+    }
+  }
+
   applyLang(lang);
 }
 
@@ -698,7 +712,10 @@ function applyLang(lang) {
     const key = el.getAttribute('data-i18n');
     const t = TRANSLATIONS[key];
     if (t && t[lang]) {
-      el.innerHTML = t[lang];
+      const hasDropdown = !!el.querySelector('.dropdown-icon');
+      el.innerHTML = hasDropdown
+        ? t[lang] + ' <span class="dropdown-icon">▾</span>'
+        : t[lang];
     }
   });
 
@@ -712,5 +729,17 @@ function applyLang(lang) {
 
 // Init on page load
 document.addEventListener('DOMContentLoaded', function () {
-  applyLang(getLang());
+  var params = typeof window !== 'undefined' && window.location ? new URLSearchParams(window.location.search) : null;
+  var queryLang = params ? params.get('lang') : null;
+  if (queryLang === 'en' || queryLang === 'vi') {
+    applyLang(queryLang);
+    return;
+  }
+
+  if (typeof window !== 'undefined' && window.location && window.location.protocol === 'file:') {
+    applyLang(getLang());
+    return;
+  }
+
+  applyLang(getPageNativeLang());
 });

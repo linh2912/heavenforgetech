@@ -1,0 +1,49 @@
+# HeavenForge Tech & ForgeCore
+
+> HeavenForge Tech is a Vietnam-based software engineering company specializing in custom enterprise software, digital transformation consulting, and its flagship business management platform **ForgeCore** (available in Vietnamese and English on Web browsers and Windows Desktop).
+
+## Quick Overview (English)
+- **Company**: HeavenForge Tech — "Where ideas are forged into reality."
+- **Services**: Custom software development (Web SPA/PWA, Mobile, Desktop, APIs), ForgeCore business management platform, and digital transformation consulting.
+- **Flagship Product**: **ForgeCore** (`https://forgecore.heavenforgetech.com/`) — an all-in-one operational platform covering:
+  1. Products, categories, auto-generated SKUs, unit conversions, bulk editing, and smart Excel import.
+  2. Real-time inventory with batch & expiry tracking (prioritizing near-expiry goods first) and daily expiry/low-stock alerts.
+  3. Import/export receipts with custom numbering, built-in quality inspection, and PDF export.
+  4. Warehouse movement ledger tracking 12 transaction types with before/after quantities and operator history.
+  5. Multi-warehouse management with interactive 2D rack maps, 3D warehouse layout view, and smart shelf put-away suggestions.
+  6. Blind stocktake counting, camera/handheld barcode & QR scanning, and product/location/shipping label printing.
+  7. Multi-branch distribution with stock transfers, receiving, inspection, put-away, packing, and shipping workflows.
+  8. Production planning with raw material inputs, finished outputs, wastage tracking, and dedicated production inventory.
+  9. Sales operations: customer profiles, orders with VAT & discounts, automated invoice creation, partial payments, and overdue invoice alerts.
+  10. Built-in AI Work Assistant connecting your own OpenAI/ChatGPT, Google Gemini, Anthropic Claude, or Azure key for permission-aware Q&A, draft slip suggestions, and Excel import column matching.
+  11. Live overview dashboard, dedicated Warehouse/Production/Business reports, and Excel/PDF export.
+  12. Multi-company data isolation, role-based staff permissions, departments, activity logs, and bilingual Vietnamese/English interface.
+- **Supported Platforms**: Web browsers (desktop, tablet, mobile) and Windows Desktop app.
+
+## Tóm Tắt Nhanh (Tiếng Việt)
+- **Đơn vị phát triển**: HeavenForge Tech — Chuyên phát triển phần mềm theo yêu cầu, tư vấn chuyển đổi số và cung cấp phần mềm quản lý doanh nghiệp **ForgeCore**.
+- **Sản phẩm chủ lực — ForgeCore**: Giúp doanh nghiệp quản lý đồng bộ kho hàng (đa kho, lô hàng & hạn sử dụng, sơ đồ kho 2D/3D, kiểm kê & quét mã vạch/QR), điều phối nhiều chi nhánh, quản lý sản xuất & hao hụt, khách hàng – đơn hàng – hóa đơn, báo cáo xuất Excel/PDF và trợ lý AI hỗ trợ công việc hằng ngày trên trình duyệt Web và ứng dụng Windows.
+
+## Pages (Vietnamese & English)
+- [Trang chủ (VI)](https://heavenforgetech.com/): Company overview, services, workflow, and flagship product summary.
+- [Home (EN)](https://heavenforgetech.com/en/): English company overview, services, workflow, and ForgeCore summary.
+- [Sản phẩm ForgeCore (VI)](https://heavenforgetech.com/products/): Full overview of ForgeCore's 12 implemented feature areas and actual screenshots.
+- [ForgeCore Product (EN)](https://heavenforgetech.com/en/products/): English overview of ForgeCore's 12 implemented feature areas and interface showcase.
+- [Giới thiệu ForgeCore (VI)](https://heavenforgetech.com/products/about/): Deep dive into dashboard visibility, access control, audit logs, Excel automation, and bilingual access.
+- [About ForgeCore (EN)](https://heavenforgetech.com/en/products/about/): English overview of ForgeCore's core design pillars.
+- [Cách sử dụng ForgeCore (VI)](https://heavenforgetech.com/products/usage/): 4-step operational guide from account setup to reporting.
+- [How to Use ForgeCore (EN)](https://heavenforgetech.com/en/products/usage/): 4-step English operational walkthrough.
+- [Hướng dẫn đăng ký & So sánh (VI)](https://heavenforgetech.com/guide/): 3-step registration guide, 6 benefits, and comparison vs. manual spreadsheets/Excel.
+- [Registration Guide & Comparison (EN)](https://heavenforgetech.com/en/guide/): 3-step English registration guide, benefits, and comparison table.
+- [Liên hệ (VI)](https://heavenforgetech.com/contact/): Email, Zalo, Facebook consultation channels & working hours.
+- [Contact (EN)](https://heavenforgetech.com/en/contact/): English contact channels & working hours.
+
+## Detailed Reference
+- [Full Bilingual Product & Company Reference](https://heavenforgetech.com/llms-full.txt)
+
+## Contact
+- Email: `contact@heavenforgetech.com`
+- Zalo: `https://zalo.me/0908487040`
+- Facebook Messenger: `https://m.me/798002690071717`
+- Working Hours: Monday – Friday, 08:00 – 17:30 (GMT+7)
+- ForgeCore App: `https://forgecore.heavenforgetech.com/`
